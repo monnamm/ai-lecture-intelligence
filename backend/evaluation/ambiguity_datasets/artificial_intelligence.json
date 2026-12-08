@@ -1,0 +1,169 @@
+{
+  "dataset_name": "ai_semantic_ambiguity_v1",
+  "dataset_type": "synthetic_semantic_ambiguity",
+  "subject": "Artificial Intelligence",
+  "chunk_count": 4,
+  "total_concepts": 10,
+  "explained_concepts": [
+    {
+      "concept": "למידת חיזוק",
+      "explanation": "סוכן לומד מדיניות פעולה באמצעות אינטראקציה עם סביבה וקבלת תגמולים על הפעולות שהוא מבצע.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "תוחלת תועלת",
+      "explanation": "בחירת פעולה בתנאי אי ודאות לפי הממוצע המשוקלל של התועלות האפשריות וההסתברויות שלהן.",
+      "timestamp": "00:04:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רשתות עצביות",
+      "explanation": "מודלים חישוביים המורכבים משכבות של יחידות המקבלות קלט ומבצעות טרנספורמציות באמצעות משקלים.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "פונקציית ערך",
+      "explanation": "הערכת התגמול המצטבר הצפוי בעתיד כאשר הסוכן נמצא במצב מסוים ופועל לפי מדיניות נתונה.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "בעיית השודד מרובה הזרועות",
+      "explanation": "בעיית החלטה חוזרת שבה יש לבחור בין פעולות בעלות התפלגויות תגמול שאינן ידועות מראש.",
+      "timestamp": "00:10:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "התפשטות לאחור",
+      "explanation": "חישוב גרדיאנטים של פונקציית ההפסד ביחס למשקלי הרשת באמצעות כלל השרשרת.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "מדיניות פעולה",
+      "explanation": "כלל הקובע כיצד הסוכן בוחר פעולות בהתאם למצב שבו הוא נמצא בסביבה.",
+      "timestamp": "00:14:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "חקירה וניצול",
+      "explanation": "איזון בין בחירת פעולות מוכרות בעלות תגמול צפוי גבוה לבין בחינת פעולות חדשות לצורך למידת מידע על תגמולים עתידיים.",
+      "timestamp": "00:16:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "קבלת החלטות בתנאי אי ודאות",
+      "explanation": "בחירה בין חלופות כאשר תוצאות הפעולות אינן ידועות בוודאות ויש להתחשב במידע ובהסתברויות.",
+      "timestamp": "00:18:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "פונקציית אקטיבציה",
+      "explanation": "פונקציה המופעלת על הקלט המשוקלל של יחידה עצבית ומאפשרת לרשת לייצג קשרים לא לינאריים.",
+      "timestamp": "00:20:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "ambiguity_metadata": {
+    "ambiguity_type": "overlapping_academic_topics",
+    "ambiguous_concept_ids": [
+      "C008"
+    ],
+    "reference_review_status": "pending_qualitative_review"
+  },
+  "reference_sections": [
+    {
+      "title": "למידת חיזוק",
+      "concept_ids": [
+        "C001",
+        "C004",
+        "C007",
+        "C008"
+      ]
+    },
+    {
+      "title": "קבלת החלטות בתנאי אי ודאות",
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C009"
+      ]
+    },
+    {
+      "title": "רשתות עצביות",
+      "concept_ids": [
+        "C003",
+        "C006",
+        "C010"
+      ]
+    }
+  ],
+  "reference_partitions": [
+    {
+      "reference_id": "R001",
+      "rationale": "Exploration and exploitation is grouped with reinforcement learning because it governs agent behaviour and learning from rewards.",
+      "sections": [
+        {
+          "title": "למידת חיזוק",
+          "concept_ids": [
+            "C001",
+            "C004",
+            "C007",
+            "C008"
+          ]
+        },
+        {
+          "title": "קבלת החלטות בתנאי אי ודאות",
+          "concept_ids": [
+            "C002",
+            "C005",
+            "C009"
+          ]
+        },
+        {
+          "title": "רשתות עצביות",
+          "concept_ids": [
+            "C003",
+            "C006",
+            "C010"
+          ]
+        }
+      ]
+    },
+    {
+      "reference_id": "R002",
+      "rationale": "Exploration and exploitation is grouped with uncertain decision-making because it describes the trade-off between information acquisition and expected reward.",
+      "sections": [
+        {
+          "title": "למידת חיזוק",
+          "concept_ids": [
+            "C001",
+            "C004",
+            "C007"
+          ]
+        },
+        {
+          "title": "קבלת החלטות בתנאי אי ודאות",
+          "concept_ids": [
+            "C002",
+            "C005",
+            "C008",
+            "C009"
+          ]
+        },
+        {
+          "title": "רשתות עצביות",
+          "concept_ids": [
+            "C003",
+            "C006",
+            "C010"
+          ]
+        }
+      ]
+    }
+  ]
+}

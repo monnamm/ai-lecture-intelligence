@@ -1,0 +1,902 @@
+{
+  "experiment_type": "frozen_explanation_noise_robustness",
+  "manifest_version": 1,
+  "model": "gemini-3.5-flash-lite",
+  "configurations": [
+    "v1_baseline",
+    "v3_timestamp_hidden"
+  ],
+  "source_manifest_path": "evaluation/robustness_datasets/noise/manifest.json",
+  "source_manifest_sha256": "6bb9bdcff95b971e72b99251f2d8123843b5789caf988082416462831ec6b065",
+  "acceptance_criteria": {
+    "required_successful_experiments": 60,
+    "required_concept_retention": 1.0,
+    "maximum_missing_concepts": 0,
+    "maximum_unknown_concepts": 0,
+    "maximum_duplicate_concepts": 0,
+    "maximum_modified_records": 0,
+    "minimum_candidate_mean_f1_by_noise_level": {
+      "clean": 0.95,
+      "light": 0.9,
+      "moderate": 0.85,
+      "heavy": 0.8
+    },
+    "maximum_candidate_degradation_pp_by_noise_level": 5.0
+  },
+  "datasets": [
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_clean_seed_42",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "clean",
+      "seed": 42,
+      "target_noise_rate": 0.0,
+      "realised_noise_rate": 0.0,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_clean.json",
+      "dataset_sha256": "f248608fcb01680664afaf1a14aa00765db8bb96537e2d9ee2f4314846635c6e",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 0,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "ab95efb63ba0106ca575e0ed4a05b96ee47ddfa961d3baab4940f641abfe61c1",
+          "characters": 4043
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "ba0a9feacf814b3d9aa5c8d9cb9584e949aad70962112d569343854c480931c5",
+          "characters": 4540
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_light_seed_42",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 42,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.1016949152542373,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_light_seed_42.json",
+      "dataset_sha256": "f077b8a75a6e6623c57832bdc30529ba3b2fc0bee4283940738a75238d698e6f",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 12,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "c1514b41bb72f078f689f2b472416f8ad96487f038d300cb25739cdaa5df9ffe",
+          "characters": 4059
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "1a2180380125341198684a8b9079376192604daf7207373e59196f7be3574646",
+          "characters": 4556
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_light_seed_123",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 123,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.1016949152542373,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_light_seed_123.json",
+      "dataset_sha256": "628a2c7b7d2296d21f17e332bf927278246b5daa998975993f668229b0777f67",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 12,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "24c5e9db56e7d45d6ce456ef4706aa7f8f7dc951c6a87e96c8ed7cf8bbb797b8",
+          "characters": 4081
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "065a9f6c0d8a761e5dc67e40bbbdb7eaa477150a8fbf047e225d37e5fb4ff3b5",
+          "characters": 4578
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_light_seed_2026",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 2026,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.1016949152542373,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_light_seed_2026.json",
+      "dataset_sha256": "3290763ea04ca78f37141ae228db13a0cd3dc78ffcb40b9ca82d872826374c43",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 12,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "ca7a05bb82a4717c5b8b6861785de77ae30f061e5a7a8688bf3581b5390fe680",
+          "characters": 4088
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "ed61aa83aa8408d39bef4bee744531e5393352f731a5a5e5fe6d0c6e0deedf76",
+          "characters": 4585
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_moderate_seed_42",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 42,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.19491525423728814,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_moderate_seed_42.json",
+      "dataset_sha256": "e422d166625a4371b7616a979f92b2bc3ad285962665e105574cbddd32e3810d",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 23,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "018a6201c9aecf99554712aec680832859c49230f222424ae93eee559f236ac2",
+          "characters": 4120
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "e2f7cf3596253801de2687346c94616fbebc3a21b6d3f4b4563fe02789e1c147",
+          "characters": 4617
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_moderate_seed_123",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 123,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.19491525423728814,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_moderate_seed_123.json",
+      "dataset_sha256": "e8a5fcc1daca1b0c78713ce2119c8bb35cb793449a5ad386a25636fae136dae8",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 23,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "c7611f9467428473664b4acfce9ca6abff2d62f61dcd46720f21ddf285619b19",
+          "characters": 4118
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "17227847e3bdeeeeea84bd386ecd188a60cd0ac5a843e3baddc9bc16b1c8014f",
+          "characters": 4615
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_moderate_seed_2026",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 2026,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.19491525423728814,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_moderate_seed_2026.json",
+      "dataset_sha256": "d080e1ea56378dd37dc831419aa2e26d685a7b41d017123492fac1dc4d7b44f3",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 23,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "31c516e900313b7216553462ab1b9a38c4f0a8f5c56035e50ebe1156fe1335c5",
+          "characters": 4138
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "5b24588052640067e8d4486f11c072d44f62bb73eb2d034f47629bc4ed609a88",
+          "characters": 4635
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_heavy_seed_42",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 42,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3559322033898305,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_heavy_seed_42.json",
+      "dataset_sha256": "d7bbd495d395bcbeeba2ead28f9fadde0bd3fb504f164bbbc18310791f48a002",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 42,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "2e78b823709947ca18a9bcc9947a1beafc7826a9e1d9c84cd3819c515f620508",
+          "characters": 4172
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "72031aa3466d71f115b104e7b22f0ae00db62def7e4f583ce423aa115e07c44b",
+          "characters": 4669
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_heavy_seed_123",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 123,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3559322033898305,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_heavy_seed_123.json",
+      "dataset_sha256": "c03d57df492b1a2e0e5b0e60b81952c6b781d3e6a459bb2c57eeff8c6698477e",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 42,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "9e4f8ea23924ca8a1dabb79ab23d8924ad41e17c5f7b6cdd0e1291b7c5b3d2b7",
+          "characters": 4154
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "565597d4efdc1ef9c5eb97af74e423c84cb5b4e992836c9cd30218db3c1979e8",
+          "characters": 4651
+        }
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "dataset_name": "machine_learning_topic_grouping_v1_noise_heavy_seed_2026",
+      "subject": "Machine Learning",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 2026,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3559322033898305,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "source_sha256": "1d9062a5ec4ac60dae92f466b7b646d8b8823e215e0eb2f648546bd8e66a3d55",
+      "dataset_path": "evaluation/robustness_datasets/noise/ml_heavy_seed_2026.json",
+      "dataset_sha256": "82c9a93fc119504706008d0bbc9f7c6bcbe3e6059f2b4d987af7ea47f5b91c21",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 42,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "df3123bc1cfb0d4ba7942687a13d0f297b3ff96ec0c9ef5c480d5a0042805932",
+          "characters": 4210
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "6670a5890a63a153c79ff3d0846e2ec3adb08bcfb1c26ddf0859da3b5445dd13",
+          "characters": 4707
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_clean_seed_42",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "clean",
+      "seed": 42,
+      "target_noise_rate": 0.0,
+      "realised_noise_rate": 0.0,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_clean.json",
+      "dataset_sha256": "118d0248c19ffda2a11760084b611975016cdf5c1978f6631c3c3cc10a5b2163",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 0,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "1b4be01e15d251653cf9eee9cacc4cacfb942c9ce313386e473e00c460dbbbff",
+          "characters": 4156
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "b5eb0b7c8919f41f714a4ebd02aac0d1561946cdf99fa14c06e84039ae242c96",
+          "characters": 4653
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_light_seed_42",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 42,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.11409395973154363,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_light_seed_42.json",
+      "dataset_sha256": "65372973ad48c253d1685ee727c83905917b6b82d143d4c24b3e15d1e8e147b2",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 17,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "925da15a24a8e746f2b28d0d81509a4fc452ba7a6402ed54dcb9070f27a98b0a",
+          "characters": 4186
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "20c0a3eebb767cc8d8946af5a4b3988f82a839ecd02a62f8234b2132b370c732",
+          "characters": 4683
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_light_seed_123",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 123,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.11409395973154363,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_light_seed_123.json",
+      "dataset_sha256": "438faf6b43802dad9c99112919ae50d6260582134a0308200492ed0b880fbfe6",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 17,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "22ede961dfd524f2a6f27967b6a63d63ff513959bccf398bad65ae2152ece804",
+          "characters": 4210
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "0e0364e8f2de3a3ed8909ba011b6ef66c10936b7e088fb209a86357b1546425b",
+          "characters": 4707
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_light_seed_2026",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 2026,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.11409395973154363,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_light_seed_2026.json",
+      "dataset_sha256": "cf075e5e8d09604c4fa349c10a548f5d244be8cc0a5d51f7c81b7cb09f50a623",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 17,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "5b60c28bd94f81f85f8269dbaa6ca6ceafccef46d74bc2c5c52a18e3256de8d9",
+          "characters": 4223
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "a098773d4b0504b0208f96a6576e7a5a11e893738b5b03d192d5d105518dedef",
+          "characters": 4720
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_moderate_seed_42",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 42,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.2080536912751678,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_moderate_seed_42.json",
+      "dataset_sha256": "a46e25bac9bfbc749fe9d185fcf7b6ab54c49741814dc82cdd9e408b02639cc7",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 31,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "bf51cfa410e33d80806121f23e2f825b46c6c5f146f85e2c47f8802e325cb63d",
+          "characters": 4220
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "0d39672f4e39f6edfa311ee898359c32d849b2e4f509d5918f9b37cd91ea1129",
+          "characters": 4717
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_moderate_seed_123",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 123,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.2080536912751678,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_moderate_seed_123.json",
+      "dataset_sha256": "2dfe2de7abee1397d745bace025df23bc5d76cb73617b118b56ddfcdea8d76bd",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 31,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "5c6404abfa824d85fe7e40cfdc2961568628769ffa73b0e0f6479a49802fe495",
+          "characters": 4244
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "9c2288558037882437e69a5f4be0de0855616c17eae64897b990ff8a5e31e98c",
+          "characters": 4741
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_moderate_seed_2026",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 2026,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.2080536912751678,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_moderate_seed_2026.json",
+      "dataset_sha256": "890b505fa095c0a6020191f48a98b3e62812ba47c671310b7db21aadf162f30a",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 31,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "801dd823dac4fc97551be4ad56d48691017bc6f26e75635531a4a7d2346a37b9",
+          "characters": 4266
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "d088fdf4df6ab36535685edfd69e7a5c9b1087777739f67caa3a59848616bf4b",
+          "characters": 4763
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_heavy_seed_42",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 42,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3422818791946309,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_heavy_seed_42.json",
+      "dataset_sha256": "fbe04ae405a9c764778626d1c777d4556361313a5131789b6a5d6fd7c292e21e",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 51,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "76eb2b5e8599e13a35ce3859af846e362d512db6c4b0ef9f4201106bafef86a5",
+          "characters": 4288
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "164d66149322e2d037bfb357090f6a0e73d0ca3d6a6c027926744c6953013f55",
+          "characters": 4785
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_heavy_seed_123",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 123,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3422818791946309,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_heavy_seed_123.json",
+      "dataset_sha256": "0ed830e9c66f84b7457d5f3e169464896e81a0e1ec18a9354f9df82ab2403f13",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 51,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "42085a8f96e95dcee771364265e90903df5c16b44cc580ea3a1bb3b676ec6332",
+          "characters": 4333
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "0f783c30db42bb7efab7e00cc1fa36a5baf32ea71c5ea61f248e9cb7ce7917dd",
+          "characters": 4830
+        }
+      }
+    },
+    {
+      "dataset_key": "os",
+      "dataset_name": "operating_systems_topic_grouping_v1_noise_heavy_seed_2026",
+      "subject": "Operating Systems",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 2026,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.3422818791946309,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "source_sha256": "693c702fc51cadec8d1556bd71fe3cdd6a21841cb7883e2adda49d2a9ea2d137",
+      "dataset_path": "evaluation/robustness_datasets/noise/os_heavy_seed_2026.json",
+      "dataset_sha256": "8b79e6a596c2c628c958edf5874636048bc78582a8033de6cdae2a695c45ab9a",
+      "concept_count": 9,
+      "reference_pairs": 36,
+      "applied_operations": 51,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "f4ecbe25dccb281075f431a346974a0d592aa695bf5a50a00a494222480734fd",
+          "characters": 4358
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "85554e9e351c43897563f5268daf8d666b773d636d2639c77a53b99e8fdb3127",
+          "characters": 4855
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_clean_seed_42",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "clean",
+      "seed": 42,
+      "target_noise_rate": 0.0,
+      "realised_noise_rate": 0.0,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_clean.json",
+      "dataset_sha256": "f3588d1121ab85d4c15af1f25018b94d59b75658beeec083b8c690788f7a158a",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 0,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "45eed8e6581af0b9edef6290f094e1eb2e6c9457598175eceee82a6955ddb770",
+          "characters": 4463
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "082b47b48519752f4cd743ba023329ebb899b897c5e3f5b39edb05f33d796992",
+          "characters": 4931
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_light_seed_42",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 42,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.10714285714285714,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_light_seed_42.json",
+      "dataset_sha256": "0ee8132016dcf7b64cd10908de2f62918e94b8b4b113ece7c6c8a039daa156b8",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 18,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "2ad1fb017efc3ecb1528be9c8cd00d122322e6e85e9bc3013e9dc7b91e88b5bf",
+          "characters": 4524
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "13f14cb644d3eeea140cb968fca7e4af82c802e0585884e7307282b698f7ad0b",
+          "characters": 4992
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_light_seed_123",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 123,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.10714285714285714,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_light_seed_123.json",
+      "dataset_sha256": "01e8af5d6d186bacc9351a8642ba0a67149c63272960fb5c5407031c0b7d324c",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 18,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "e7f3bf280db0533a8409d37068be6a9c14bd956efd7494aaad1f98ffaacf3476",
+          "characters": 4529
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "0402fe9b8eaffc21d88aa0314dac2538c22050190fee9e33bc4c8d029a46a943",
+          "characters": 4997
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_light_seed_2026",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "light",
+      "seed": 2026,
+      "target_noise_rate": 0.1,
+      "realised_noise_rate": 0.10714285714285714,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_light_seed_2026.json",
+      "dataset_sha256": "08e46d6209cfb1a17b30dc2a8814fa4b34ffdda667e5b3a94392ea00950ef92d",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 18,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "103d52c374da016b1f641619ca705e627eb369f3f91d910b452934540ab07b8f",
+          "characters": 4546
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "6a3e7805deaeabc9edd59c30f31b21d3eb053d76907c180bb8d2ca620782e05c",
+          "characters": 5014
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_moderate_seed_42",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 42,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.20238095238095238,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_moderate_seed_42.json",
+      "dataset_sha256": "fe85cfe1ea24dcdc3c0a532f07e3d74ff2f59a9b6de14bbb8e2fba1f632270da",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 34,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "5598f19f45053e9801185ad6dacbea9e1851e414c34e23288be847992ff04d6d",
+          "characters": 4558
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "b20ceb82844f84d765e7dc074bcddc7d6b48a4a167295ffe0b68ed8e3dc5e45c",
+          "characters": 5026
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_moderate_seed_123",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 123,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.20238095238095238,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_moderate_seed_123.json",
+      "dataset_sha256": "afe75f4b9dff8b1537c4c9fa35da43ee9d2a10fdd5d7134c2908b4b5c89095d4",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 34,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "0d305f4eea685d7ce782b5ca57fe8bc3e5a504176e7f5579428080c33a355d98",
+          "characters": 4583
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "33cb0689e483c3ca8076120e3f2a852d57edc7be52630f665578bb9bd2513714",
+          "characters": 5051
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_moderate_seed_2026",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "moderate",
+      "seed": 2026,
+      "target_noise_rate": 0.2,
+      "realised_noise_rate": 0.20238095238095238,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_moderate_seed_2026.json",
+      "dataset_sha256": "e02ba64c7c4649bb934ebded8747aff99a72f940563dfa572013c65526ff43c6",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 34,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "1e3b668c6b314d22fc449dab02bf6e0842f3e0bfbdd8274a1ec6b99e5ae52024",
+          "characters": 4652
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "aedcbf719dfe0f6653a5454651f9e911af41bbe74b2c9d92c49250d7c5a6e4ad",
+          "characters": 5120
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_heavy_seed_42",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 42,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.35714285714285715,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_heavy_seed_42.json",
+      "dataset_sha256": "bc9799c5f2462641893df1d7d35d7da1977c2c43982bebb78c4b5cfb44a1c88b",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 60,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "33c112b30e82bf089488dff0c40082d090476afe13cdcb41d41bffcdaa5c68ab",
+          "characters": 4625
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "5ddf233b030a88a32be11336eda7634d840e7f9dbde8b011cf54e1e25ae84c6a",
+          "characters": 5093
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_heavy_seed_123",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 123,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.35714285714285715,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_heavy_seed_123.json",
+      "dataset_sha256": "2879e98bfd13df7e29b89794165e3c702df124b21db02414aeebe3d88ec7b79e",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 60,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "3701fc4dd0aa13b4fdc81ab674cfa180b1fa8738082a917d936ceb776a60789a",
+          "characters": 4583
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "301da3fad03f0df20a30364fe554d0974c3ff33186ec64f961dbc6dc8a86e993",
+          "characters": 5051
+        }
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "dataset_name": "psychology_topic_grouping_v1_noise_heavy_seed_2026",
+      "subject": "Psychology",
+      "dataset_type": "synthetic_explanation_noise",
+      "noise_level": "heavy",
+      "seed": 2026,
+      "target_noise_rate": 0.35,
+      "realised_noise_rate": 0.35714285714285715,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "source_sha256": "4980d26784aa4b163c655677766a60d9401d660d5ccbb57cc01cfdc31990bd91",
+      "dataset_path": "evaluation/robustness_datasets/noise/psychology_heavy_seed_2026.json",
+      "dataset_sha256": "722e442cdb38909c89b3d18506df0c1e25c5a3ad615bf31afafe73751c8701ed",
+      "concept_count": 10,
+      "reference_pairs": 45,
+      "applied_operations": 60,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "524038c5c31a9488ddc77e8b44acc6c24ab267ca12c7b66dcf3bf1b90c0c8b37",
+          "characters": 4656
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "c05a1a14d9167f6d1206f2cd46d07af9a3438022e80f903600808674d476b914",
+          "characters": 5124
+        }
+      }
+    }
+  ],
+  "source_file_hashes": {
+    "lecture_topic_grouper.py": "a08995476b9cd3e7ac2be405e51e56e7388294adce975a68194c2550ea79edb7",
+    "lecture_topic_grouper_experimental.py": "05df67f0302720e9c578810c56125728cf4ec2744e76d33c092f89fe27791fd7",
+    "lecture_summariser.py": "43b0e04072323564bf033b38f730cb896ee6df3241121d404dc3f98bb55b4503",
+    "evaluation/noise_perturbation.py": "3358d79cf51c379727f792b1e571caf6f441f47dbf9da56bfbc350813e8de17d",
+    "evaluation/test_noise_perturbation.py": "8cc73ae84b8f39dfdea24b9a0bf1b00c19c0f46c604417196d1a2b6ca256f423",
+    "evaluation/generate_noise_datasets.py": "0f5ff1626533c3bb1c5ae4e988c9c7ab71364645e492aa1748f9bf7a3041a03e",
+    "evaluation/inspect_noise_quality.py": "1bad1e8ced944ba488468d8e8f07116d28481624145cc8a03ec81d0a9225f9e5",
+    "evaluation/test_experimental_topic_grouping.py": "a645b32e2942cada7c701f5299d1c58b622dd840435373d1359a3b1cacf794c1",
+    "evaluation/evaluate_topic_grouping.py": "755aeaf075c95bfe027cbc5f7edc0e2b4a50ec2e8a5097a8d885535d69d0cc6d",
+    "evaluation/test_topic_grouping_reproducibility.py": "787571c8c4a5f0100618bf5863667d201b1323ca0188f3cf457827d402d79a15",
+    "evaluation/freeze_noise_evaluation.py": "54f171adacd85a223d08b6d45fdd1c35904bed71c22157f9bfa816c8df43dc08"
+  },
+  "qualitative_review": {
+    "status": "accepted_for_topic_grouping_evaluation",
+    "review_seed": 42,
+    "sampled_variants": 9,
+    "reviewed_explanations": 27,
+    "selection_method": "risk_based_character_corruption",
+    "transposition_fallback_deletions": 0,
+    "benchmark_changes_required": false,
+    "independent_expert_review": false,
+    "full_semantic_equivalence_established": false
+  },
+  "evaluation_policy": {
+    "runs_per_configuration_per_dataset": 1,
+    "selection_policy": "first_successful_validated_result",
+    "preserve_failed_attempts": true,
+    "fresh_clean_control_evaluations": true,
+    "mean_f1_definition": "arithmetic_mean_of_experiment_pairwise_f1",
+    "compare_configurations_on_identical_inputs": true,
+    "no_dataset_prompt_or_reference_changes_after_results": true,
+    "no_acceptance_threshold_changes_after_results": true
+  },
+  "totals": {
+    "subjects": 3,
+    "benchmark_variants": 30,
+    "variants_by_noise_level": {
+      "clean": 3,
+      "light": 9,
+      "moderate": 9,
+      "heavy": 9
+    },
+    "unique_source_concepts": 28,
+    "dataset_concept_instances": 280,
+    "preserved_reference_pairs": 1170,
+    "noise_operations": 864,
+    "planned_experiments": 60,
+    "planned_concept_instances": 560,
+    "planned_evaluated_pairs": 2340
+  },
+  "limitations": [
+    "Simulated explanation-level noise is not a measured Panopto transcription error rate.",
+    "Concept names and timestamps remain clean.",
+    "Noise levels are not cumulative.",
+    "Reference partitions are inherited from authored development benchmarks.",
+    "Qualitative review used a targeted sample, not independent expert annotation.",
+    "Repeated seeds are correlated variants of the same underlying concepts.",
+    "One successful run per configuration and variant does not measure run-to-run variance.",
+    "The model identifier is recorded but does not guarantee immutable provider weights.",
+    "Acceptance thresholds are project-specific engineering criteria."
+  ],
+  "production_configuration_selected": false,
+  "frozen_at": "2026-11-30T21:05:21.496830+00:00"
+}

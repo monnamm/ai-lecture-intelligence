@@ -1,0 +1,1351 @@
+{
+  "benchmark_version": "1.0.0",
+  "merge_window_seconds": 300,
+  "label_source": "synthetic design labels",
+  "cases": [
+    {
+      "case_id": "M001",
+      "domain": "computability",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M002",
+      "domain": "computability",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The   extended   transition   function   processes   words.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M003",
+      "domain": "computability",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Extended transition function",
+              "explanation": "Delta star processes an entire input word.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M004",
+      "domain": "computability",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "הגדרה רקורסיבית של דלתא סטאר",
+              "explanation": "The function is defined recursively.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M005",
+      "domain": "computability",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words. The empty word leaves the state unchanged.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M006",
+      "domain": "computability",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The function processes only single symbols.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M007",
+      "domain": "computability",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "דלתא סטאר",
+              "explanation": "The extended transition function processes words.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M008",
+      "domain": "computability",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "DFA word acceptance",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "NFA word acceptance",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M009",
+      "domain": "machine_learning",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M010",
+      "domain": "machine_learning",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An   algorithm   that   moves   against   the   gradient.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M011",
+      "domain": "machine_learning",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent optimisation",
+              "explanation": "Parameters move in the negative gradient direction.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M012",
+      "domain": "machine_learning",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent update rule",
+              "explanation": "The learning rate scales the gradient update.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M013",
+      "domain": "machine_learning",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient. An excessive learning rate may cause divergence.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M014",
+      "domain": "machine_learning",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "The algorithm moves along the positive gradient.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M015",
+      "domain": "machine_learning",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Gradient descent",
+              "explanation": "An algorithm that moves against the gradient.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M016",
+      "domain": "machine_learning",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "x + y",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "x - y",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M017",
+      "domain": "operating_systems",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M018",
+      "domain": "operating_systems",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes   wait   indefinitely   for   resources.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M019",
+      "domain": "operating_systems",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes remain blocked while waiting for resources.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M020",
+      "domain": "operating_systems",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock prevention",
+              "explanation": "Break at least one necessary deadlock condition.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M021",
+      "domain": "operating_systems",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources. Circular wait is a necessary condition.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M022",
+      "domain": "operating_systems",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "All waiting processes are guaranteed to progress.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M023",
+      "domain": "operating_systems",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Deadlock",
+              "explanation": "Processes wait indefinitely for resources.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M024",
+      "domain": "operating_systems",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Preemptive scheduling",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Non-preemptive scheduling",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M025",
+      "domain": "psychology",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M026",
+      "domain": "psychology",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning   through   association   between   stimuli.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M027",
+      "domain": "psychology",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Pavlovian conditioning",
+              "explanation": "Learning occurs by associating stimuli.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M028",
+      "domain": "psychology",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Extinction in classical conditioning",
+              "explanation": "The conditioned response weakens.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M029",
+      "domain": "psychology",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli. Spontaneous recovery may occur after extinction.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M030",
+      "domain": "psychology",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning occurs without stimulus association.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M031",
+      "domain": "psychology",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Classical conditioning",
+              "explanation": "Learning through association between stimuli.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M032",
+      "domain": "psychology",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Positive reinforcement",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Negative reinforcement",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M033",
+      "domain": "economics",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M034",
+      "domain": "economics",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A   sustained   increase   in   the   general   price   level.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M035",
+      "domain": "economics",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "The overall level of prices rises persistently.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M036",
+      "domain": "economics",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation measurement",
+              "explanation": "Price indices measure changes in prices.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M037",
+      "domain": "economics",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level. Inflation reduces purchasing power, all else equal.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M038",
+      "domain": "economics",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained decrease in the general price level.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M039",
+      "domain": "economics",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Inflation",
+              "explanation": "A sustained increase in the general price level.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M040",
+      "domain": "economics",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Nominal interest rate",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Real interest rate",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M041",
+      "domain": "computational_biology",
+      "category": "exact_duplicate",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M042",
+      "domain": "computational_biology",
+      "category": "whitespace_variation",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence   between   biological   sequences.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M043",
+      "domain": "computational_biology",
+      "category": "semantic_paraphrase",
+      "expected_removal": true,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Biological sequence alignment",
+              "explanation": "Establishing correspondence between biological sequences.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M044",
+      "domain": "computational_biology",
+      "category": "related_concept",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment scoring",
+              "explanation": "Matches and gaps receive numerical scores.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M045",
+      "domain": "computational_biology",
+      "category": "additional_information",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences. Gap penalties influence the resulting alignment.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M046",
+      "domain": "computational_biology",
+      "category": "contradictory_explanation",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "The method does not compare biological sequences.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M047",
+      "domain": "computational_biology",
+      "category": "outside_merge_window",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Sequence alignment",
+              "explanation": "Correspondence between biological sequences.",
+              "timestamp": "00:07:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "M048",
+      "domain": "computational_biology",
+      "category": "distinct_context",
+      "expected_removal": false,
+      "chunk_summaries": [
+        {
+          "chunk_id": 1,
+          "key_concepts": [
+            {
+              "concept": "Global alignment",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:01:00"
+            }
+          ]
+        },
+        {
+          "chunk_id": 2,
+          "key_concepts": [
+            {
+              "concept": "Local alignment",
+              "explanation": "A context-specific academic concept.",
+              "timestamp": "00:02:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

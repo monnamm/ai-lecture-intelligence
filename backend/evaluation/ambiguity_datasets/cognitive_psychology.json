@@ -1,0 +1,169 @@
+{
+  "dataset_name": "cognitive_psychology_ambiguity_v1",
+  "dataset_type": "synthetic_semantic_ambiguity",
+  "subject": "Cognitive Psychology",
+  "chunk_count": 4,
+  "total_concepts": 10,
+  "explained_concepts": [
+    {
+      "concept": "זיכרון אפיזודי",
+      "explanation": "מערכת זיכרון המאפשרת לזכור אירועים אישיים ואת ההקשר שבו הם התרחשו.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "בקרה מעכבת",
+      "explanation": "יכולת לדכא תגובות אוטומטיות או מידע שאינו רלוונטי למטרה הנוכחית.",
+      "timestamp": "00:04:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "תפיסת עומק",
+      "explanation": "יכולת להעריך מרחקים ומיקום של עצמים במרחב באמצעות רמזים חזותיים.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "זיכרון סמנטי",
+      "explanation": "מערכת זיכרון הכוללת ידע כללי על מושגים עובדות ומשמעויות שאינו תלוי באירוע אישי מסוים.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "גמישות קוגניטיבית",
+      "explanation": "יכולת להתאים אסטרטגיות חשיבה והתנהגות לדרישות משתנות של משימה או סביבה.",
+      "timestamp": "00:10:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "קביעות תפיסתית",
+      "explanation": "שמירה על תפיסה יציבה של תכונות עצמים למרות שינויים בתנאי הצפייה.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "קידוד זיכרון",
+      "explanation": "תהליך שבו מידע מעובד ומיוצג באופן המאפשר את אחסונו ושליפתו בהמשך.",
+      "timestamp": "00:14:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "זיכרון עבודה",
+      "explanation": "מערכת בעלת קיבולת מוגבלת המחזיקה מידע באופן זמני ומאפשרת עיבוד פעיל שלו לצורך ביצוע משימות.",
+      "timestamp": "00:16:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "מעבר בין משימות",
+      "explanation": "יכולת לשנות את מערך הכללים והתגובות הפעיל כאשר עוברים ממשימה אחת לאחרת.",
+      "timestamp": "00:18:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "ארגון תפיסתי",
+      "explanation": "תהליך שבו מערכת התפיסה מארגנת גירויים חזותיים ליחידות בעלות משמעות.",
+      "timestamp": "00:20:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "ambiguity_metadata": {
+    "ambiguity_type": "shared_cognitive_mechanisms",
+    "ambiguous_concept_ids": [
+      "C008"
+    ],
+    "reference_review_status": "pending_qualitative_review"
+  },
+  "reference_sections": [
+    {
+      "title": "מערכות זיכרון",
+      "concept_ids": [
+        "C001",
+        "C004",
+        "C007",
+        "C008"
+      ]
+    },
+    {
+      "title": "תפקודים ניהוליים",
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C009"
+      ]
+    },
+    {
+      "title": "תפיסה חזותית",
+      "concept_ids": [
+        "C003",
+        "C006",
+        "C010"
+      ]
+    }
+  ],
+  "reference_partitions": [
+    {
+      "reference_id": "R001",
+      "rationale": "Working memory is grouped with memory systems because it supports temporary storage and manipulation of information.",
+      "sections": [
+        {
+          "title": "מערכות זיכרון",
+          "concept_ids": [
+            "C001",
+            "C004",
+            "C007",
+            "C008"
+          ]
+        },
+        {
+          "title": "תפקודים ניהוליים",
+          "concept_ids": [
+            "C002",
+            "C005",
+            "C009"
+          ]
+        },
+        {
+          "title": "תפיסה חזותית",
+          "concept_ids": [
+            "C003",
+            "C006",
+            "C010"
+          ]
+        }
+      ]
+    },
+    {
+      "reference_id": "R002",
+      "rationale": "Working memory is grouped with executive functions because it supports goal-directed cognitive control and active information use.",
+      "sections": [
+        {
+          "title": "מערכות זיכרון",
+          "concept_ids": [
+            "C001",
+            "C004",
+            "C007"
+          ]
+        },
+        {
+          "title": "תפקודים ניהוליים",
+          "concept_ids": [
+            "C002",
+            "C005",
+            "C008",
+            "C009"
+          ]
+        },
+        {
+          "title": "תפיסה חזותית",
+          "concept_ids": [
+            "C003",
+            "C006",
+            "C010"
+          ]
+        }
+      ]
+    }
+  ]
+}

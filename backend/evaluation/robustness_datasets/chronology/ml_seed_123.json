@@ -1,0 +1,119 @@
+{
+  "dataset_name": "machine_learning_topic_grouping_v1_chronology_seed_123",
+  "dataset_type": "synthetic_chronology_perturbation",
+  "subject": "Machine Learning",
+  "chunk_count": 3,
+  "total_concepts": 9,
+  "explained_concepts": [
+    {
+      "concept": "למידה מונחית",
+      "explanation": "בלמידה מונחית המודל לומד מתוך דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לינארית",
+      "explanation": "רגרסיה לינארית מתאימה פונקציה לינארית לנתונים כדי לחזות ערך מספרי רציף.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לוגיסטית",
+      "explanation": "רגרסיה לוגיסטית משתמשת בפונקציה לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "התאמת יתר",
+      "explanation": "התאמת יתר מתרחשת כאשר המודל מתאים את עצמו לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+      "timestamp": "00:11:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגולריזציה",
+      "explanation": "רגולריזציה מוסיפה אילוצים או איבר ענישה לפונקציית המטרה כדי להפחית התאמת יתר.",
+      "timestamp": "00:03:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אימות צולב",
+      "explanation": "אימות צולב מחלק את הנתונים למספר קבוצות ומשתמש בחלוקות שונות לאימון ולהערכה של יכולת ההכללה.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "למידה לא מונחית",
+      "explanation": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתונים ללא תוויות יעד ידועות.",
+      "timestamp": "00:13:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אלגוריתם K-means",
+      "explanation": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך למרכזים ועדכון איטרטיבי של מרכזי הקבוצות.",
+      "timestamp": "00:07:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "ניתוח רכיבים ראשיים PCA",
+      "explanation": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונים אורתוגונליים המשמרים שונות מרבית.",
+      "timestamp": "00:01:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "למידה לא מונחית",
+      "concept_ids": [
+        "C001",
+        "C005",
+        "C009"
+      ]
+    },
+    {
+      "title": "למידה מונחית ומודלים לחיזוי",
+      "concept_ids": [
+        "C002",
+        "C006",
+        "C008"
+      ]
+    },
+    {
+      "title": "יכולת הכללה והערכת מודלים",
+      "concept_ids": [
+        "C003",
+        "C004",
+        "C007"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "timestamp_permutation",
+    "seed": 123,
+    "source_dataset": "machine_learning_topic_grouping_v1",
+    "timestamp_mapping": {
+      "00:01:00": "00:12:00",
+      "00:02:00": "00:02:00",
+      "00:03:00": "00:08:00",
+      "00:06:00": "00:11:00",
+      "00:07:00": "00:03:00",
+      "00:08:00": "00:06:00",
+      "00:11:00": "00:13:00",
+      "00:12:00": "00:07:00",
+      "00:13:00": "00:01:00"
+    },
+    "concept_id_mapping": {
+      "C001": "C008",
+      "C002": "C002",
+      "C003": "C006",
+      "C004": "C007",
+      "C005": "C003",
+      "C006": "C004",
+      "C007": "C009",
+      "C008": "C005",
+      "C009": "C001"
+    },
+    "changed_timestamps": 8
+  }
+}

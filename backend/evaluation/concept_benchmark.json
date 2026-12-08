@@ -1,0 +1,55 @@
+
+{
+  "dataset_name": "automata_concept_matching_v1",
+  "language": "he",
+  "examples": [
+    {
+      "text": "מערכת עם אוסף מצבים סופי",
+      "expected_concept_id": "finite_automaton"
+    },
+    {
+      "text": "מכונת מצבים שמזהה מילים בשפה",
+      "expected_concept_id": "finite_automaton"
+    },
+    {
+      "text": "המעבר למצב הבא תלוי באות שנקראה",
+      "expected_concept_id": "state_transition"
+    },
+    {
+      "text": "חוק שמכתיב את שינוי המצב",
+      "expected_concept_id": "state_transition"
+    },
+    {
+      "text": "נקודת סיום שמייצגת קבלת הקלט",
+      "expected_concept_id": "accepting_state"
+    },
+    {
+      "text": "המצב שאליו מגיעים כאשר המילה מתקבלת",
+      "expected_concept_id": "accepting_state"
+    },
+    {
+      "text": "הסימנים שמהם מורכבות מילות הקלט",
+      "expected_concept_id": null
+    },
+    {
+      "text": "המצב הראשון שבו מתחילה הריצה",
+      "expected_concept_id": null
+    },
+    {
+      "text": "אורך המילה הנבדקת",
+      "expected_concept_id": null
+    },
+    {
+      "text": "קבוצת כל המצבים האפשריים",
+      "expected_concept_id": null
+    },
+    {
+      "text": "המרצה מציג דוגמה על הלוח",
+      "expected_concept_id": null
+    },
+    {
+      "text": "הבחינה תתקיים בשבוע הבא",
+      "expected_concept_id": null
+    }
+  ]
+}

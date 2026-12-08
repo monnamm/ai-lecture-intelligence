@@ -1,0 +1,113 @@
+
+{
+  "dataset_name": "computational_biology_held_out_v1",
+  "dataset_type": "synthetic_held_out_interleaved",
+  "subject": "Computational Biology",
+  "chunk_count": 4,
+  "total_concepts": 12,
+  "explained_concepts": [
+    {
+      "concept": "יישור רצפים גלובלי",
+      "explanation": "יישור גלובלי משווה שני רצפים ביולוגיים לכל אורכם באמצעות התאמות, אי התאמות ופערים, במטרה למצוא יישור בעל ציון מיטבי.",
+      "timestamp": "00:01:14",
+      "classification": "explained"
+    },
+    {
+      "concept": "עץ פילוגנטי",
+      "explanation": "עץ פילוגנטי מייצג השערה לגבי קשרים אבולוציוניים בין אורגניזמים או רצפים, כאשר הצמתים הפנימיים מייצגים אבות קדומים משוערים.",
+      "timestamp": "00:02:37",
+      "classification": "explained"
+    },
+    {
+      "concept": "ביטוי דיפרנציאלי של גנים",
+      "explanation": "ניתוח ביטוי דיפרנציאלי מזהה גנים שרמות הביטוי שלהם שונות באופן מובהק בין תנאים ביולוגיים או קבוצות ניסוי.",
+      "timestamp": "00:04:09",
+      "classification": "explained"
+    },
+    {
+      "concept": "אלגוריתם Needleman-Wunsch",
+      "explanation": "האלגוריתם משתמש בתכנות דינמי לחישוב יישור גלובלי מיטבי של שני רצפים, בהתאם לפונקציית ניקוד ולקנסות על פערים.",
+      "timestamp": "00:05:42",
+      "classification": "explained"
+    },
+    {
+      "concept": "נרמול נתוני RNA-seq",
+      "explanation": "נרמול ספירות קריאות מפחית השפעות טכניות כגון הבדלים בעומק הריצוף, כדי לאפשר השוואת רמות ביטוי בין דגימות.",
+      "timestamp": "00:07:18",
+      "classification": "explained"
+    },
+    {
+      "concept": "מרחק אבולוציוני",
+      "explanation": "מרחק אבולוציוני מעריך את כמות השינויים שהצטברו בין רצפים לאורך האבולוציה, ויכול לשמש לבניית עצים המתארים קשרי קרבה.",
+      "timestamp": "00:08:56",
+      "classification": "explained"
+    },
+    {
+      "concept": "יישור רצפים מקומי",
+      "explanation": "יישור מקומי מחפש תת רצפים בעלי דמיון גבוה בתוך שני רצפים ביולוגיים, מבלי לדרוש התאמה לאורך הרצפים המלאים.",
+      "timestamp": "00:10:21",
+      "classification": "explained"
+    },
+    {
+      "concept": "שיטת Neighbor Joining",
+      "explanation": "השיטה בונה עץ פילוגנטי מתוך מטריצת מרחקים באמצעות חיבור הדרגתי של זוגות צמתים לפי קריטריון המבוסס על המרחקים ביניהם.",
+      "timestamp": "00:12:03",
+      "classification": "explained"
+    },
+    {
+      "concept": "תיקון לריבוי השוואות",
+      "explanation": "כאשר בודקים אלפי גנים במקביל, תיקון סטטיסטי לריבוי השוואות מאפשר לשלוט בשיעור הגילויים השגויים בניתוח ביטוי דיפרנציאלי.",
+      "timestamp": "00:13:47",
+      "classification": "explained"
+    },
+    {
+      "concept": "אלגוריתם Smith-Waterman",
+      "explanation": "האלגוריתם משתמש בתכנות דינמי כדי למצוא יישור מקומי מיטבי, ומאפשר להתחיל מחדש את ציון היישור כאשר המשך ההתאמה אינו מועיל.",
+      "timestamp": "00:15:12",
+      "classification": "explained"
+    },
+    {
+      "concept": "הערכת תמיכה בענפי עץ באמצעות Bootstrap",
+      "explanation": "דגימה חוזרת של עמודות מיישור רצפים ובנייה מחדש של עצים מאפשרות להעריך באיזו תדירות מופיעים ענפים או קבוצות מסוימות.",
+      "timestamp": "00:17:36",
+      "classification": "explained"
+    },
+    {
+      "concept": "שינוי יחסי בביטוי גנים",
+      "explanation": "מדד Fold Change מתאר את היחס בין רמות הביטוי של גן בשני תנאים, ולעיתים משתמשים בלוגריתם בבסיס שתיים כדי לתאר את גודל וכיוון השינוי.",
+      "timestamp": "00:19:08",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "יישור רצפים ואלגוריתמים להשוואת רצפים",
+      "concept_ids": [
+        "C001",
+        "C004",
+        "C007",
+        "C010"
+      ]
+    },
+    {
+      "title": "פילוגנטיקה וקשרים אבולוציוניים",
+      "concept_ids": [
+        "C002",
+        "C006",
+        "C008",
+        "C011"
+      ]
+    },
+    {
+      "title": "ניתוח ביטוי גנים ונתוני RNA-seq",
+      "concept_ids": [
+        "C003",
+        "C005",
+        "C009",
+        "C012"
+      ]
+    }
+  ]
+}

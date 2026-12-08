@@ -1,0 +1,310 @@
+{
+  "experiment_type": "frozen_semantic_ambiguity_robustness",
+  "manifest_version": 1,
+  "model": "gemini-3.5-flash-lite",
+  "configurations": [
+    "v1_baseline",
+    "v3_timestamp_hidden"
+  ],
+  "repetitions": 3,
+  "source_manifest_path": "evaluation/ambiguity_datasets/manifest.json",
+  "source_manifest_sha256": "ac8edd372b91200a79686f5c38d38a68621656644c58c4e1a8b24d64e7a77612",
+  "source_file_hashes": {
+    "lecture_topic_grouper.py": "a08995476b9cd3e7ac2be405e51e56e7388294adce975a68194c2550ea79edb7",
+    "lecture_topic_grouper_experimental.py": "05df67f0302720e9c578810c56125728cf4ec2744e76d33c092f89fe27791fd7",
+    "lecture_summariser.py": "43b0e04072323564bf033b38f730cb896ee6df3241121d404dc3f98bb55b4503",
+    "evaluation/evaluate_topic_grouping.py": "755aeaf075c95bfe027cbc5f7edc0e2b4a50ec2e8a5097a8d885535d69d0cc6d",
+    "evaluation/multi_reference_evaluator.py": "08dedad6fb840cfb3040244c929b0a7c79ce72a99eaddac3a25ce963604f303e",
+    "evaluation/test_multi_reference_evaluator.py": "ff79b0f23d8d2c94119aaddb3cfb001e8b3ad1d5fd2924c9bad6d9b424c1ab0f",
+    "evaluation/generate_ambiguity_datasets.py": "97c4c25b7061f69090a78c1de589c349445df42ba1c7713b771fd992d6a3f878",
+    "evaluation/test_ambiguity_datasets.py": "b9513a4f44b98e975a073bb510106f33cd6ce732a42bfa5f0a3815a259982568",
+    "evaluation/test_topic_grouping_reproducibility.py": "787571c8c4a5f0100618bf5863667d201b1323ca0188f3cf457827d402d79a15",
+    "evaluation/freeze_ambiguity_evaluation.py": "13ba838ac4ed22ebd4ae3c2ec64346fe014357d500d3d5ee1fdf091513b8028d"
+  },
+  "academic_review": {
+    "status": "provisional_qualitative_review_completed",
+    "review_method": "assistant_assisted_academic_reasoning",
+    "independent_expert_review": false,
+    "references_defined_before_live_evaluation": true,
+    "reference_exhaustiveness_claimed": false
+  },
+  "datasets": [
+    {
+      "dataset_key": "artificial_intelligence",
+      "dataset_name": "ai_semantic_ambiguity_v1",
+      "subject": "Artificial Intelligence",
+      "dataset_path": "evaluation/ambiguity_datasets/artificial_intelligence.json",
+      "dataset_sha256": "8ac94b20cda90a18032281acba95ca326597d0d8c74fe3a7647385c83cf51ceb",
+      "concept_count": 10,
+      "possible_pairs": 45,
+      "reference_count": 2,
+      "reference_ids": [
+        "R001",
+        "R002"
+      ],
+      "prompt_fingerprints": {
+        "v1_baseline": {
+          "prompt_sha256": "9f014d1c4d2fb6268e25d7cdb0911c2a3a742ec1524750cbdda5d4f8c86e9e89",
+          "prompt_characters": 4268
+        },
+        "v3_timestamp_hidden": {
+          "prompt_sha256": "e2c68fed1742c28efd3b846e093f95d85cd532b6ff7484062ebbdb5daccfbc73",
+          "prompt_characters": 4736
+        }
+      },
+      "qualitative_review": {
+        "ambiguous_concept": "Exploration and exploitation",
+        "primary_rationale": "The exploration-exploitation trade-off governs learning and action selection in reinforcement learning.",
+        "alternative_rationale": "The trade-off also belongs to sequential decision-making under uncertainty, particularly multi-armed bandit problems.",
+        "assessment": "both_references_defensible",
+        "caveat": "Reinforcement learning and uncertain decision-making have overlapping disciplinary boundaries."
+      }
+    },
+    {
+      "dataset_key": "cognitive_psychology",
+      "dataset_name": "cognitive_psychology_ambiguity_v1",
+      "subject": "Cognitive Psychology",
+      "dataset_path": "evaluation/ambiguity_datasets/cognitive_psychology.json",
+      "dataset_sha256": "8c23bff02d09ed8664b5120b04035ce9e436602e431865eb7f626299c16bf99c",
+      "concept_count": 10,
+      "possible_pairs": 45,
+      "reference_count": 2,
+      "reference_ids": [
+        "R001",
+        "R002"
+      ],
+      "prompt_fingerprints": {
+        "v1_baseline": {
+          "prompt_sha256": "73bb468e98dc39ae8e35d2d6b94ba9c7ebff9a940372fc763f4c885cc9818f3b",
+          "prompt_characters": 4111
+        },
+        "v3_timestamp_hidden": {
+          "prompt_sha256": "760fe92399524b50615625788202eaa42032a305895edad91ef39da614dc488f",
+          "prompt_characters": 4579
+        }
+      },
+      "qualitative_review": {
+        "ambiguous_concept": "Working memory",
+        "primary_rationale": "Working memory maintains and manipulates information temporarily.",
+        "alternative_rationale": "Working memory supports goal-directed cognitive control and is commonly treated as an executive function.",
+        "assessment": "both_references_defensible",
+        "caveat": "The appropriate organisation depends on the theoretical framework and lecture objectives."
+      }
+    },
+    {
+      "dataset_key": "computational_biology",
+      "dataset_name": "computational_biology_ambiguity_v1",
+      "subject": "Computational Biology",
+      "dataset_path": "evaluation/ambiguity_datasets/computational_biology.json",
+      "dataset_sha256": "34566530c37f05c8a7b3c219402d0afd65f1aeb842e7591577d01238221c86d9",
+      "concept_count": 10,
+      "possible_pairs": 45,
+      "reference_count": 2,
+      "reference_ids": [
+        "R001",
+        "R002"
+      ],
+      "prompt_fingerprints": {
+        "v1_baseline": {
+          "prompt_sha256": "640943d6f1a146e8653b02bf78189fc05936f0ed32f474b156060a3e978cd6f5",
+          "prompt_characters": 4217
+        },
+        "v3_timestamp_hidden": {
+          "prompt_sha256": "058a721de163fd70d82e1a557cb2f1aa7e2054cebecd6141a26656301d7815e3",
+          "prompt_characters": 4685
+        }
+      },
+      "qualitative_review": {
+        "ambiguous_concept": "Principal component analysis",
+        "primary_rationale": "PCA is a linear dimensionality reduction technique.",
+        "alternative_rationale": "PCA is also an exploratory method for investigating variation and sample structure in gene expression data.",
+        "assessment": "both_references_defensible",
+        "caveat": "The distinction reflects mathematical methodology versus biological application."
+      }
+    }
+  ],
+  "execution_plan": [
+    {
+      "experiment_key": "artificial_intelligence__v1_baseline__run_01",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v1_baseline",
+      "repetition": 1,
+      "prompt_sha256": "9f014d1c4d2fb6268e25d7cdb0911c2a3a742ec1524750cbdda5d4f8c86e9e89"
+    },
+    {
+      "experiment_key": "artificial_intelligence__v3_timestamp_hidden__run_01",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 1,
+      "prompt_sha256": "e2c68fed1742c28efd3b846e093f95d85cd532b6ff7484062ebbdb5daccfbc73"
+    },
+    {
+      "experiment_key": "artificial_intelligence__v3_timestamp_hidden__run_02",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 2,
+      "prompt_sha256": "e2c68fed1742c28efd3b846e093f95d85cd532b6ff7484062ebbdb5daccfbc73"
+    },
+    {
+      "experiment_key": "artificial_intelligence__v1_baseline__run_02",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v1_baseline",
+      "repetition": 2,
+      "prompt_sha256": "9f014d1c4d2fb6268e25d7cdb0911c2a3a742ec1524750cbdda5d4f8c86e9e89"
+    },
+    {
+      "experiment_key": "artificial_intelligence__v1_baseline__run_03",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v1_baseline",
+      "repetition": 3,
+      "prompt_sha256": "9f014d1c4d2fb6268e25d7cdb0911c2a3a742ec1524750cbdda5d4f8c86e9e89"
+    },
+    {
+      "experiment_key": "artificial_intelligence__v3_timestamp_hidden__run_03",
+      "dataset_key": "artificial_intelligence",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 3,
+      "prompt_sha256": "e2c68fed1742c28efd3b846e093f95d85cd532b6ff7484062ebbdb5daccfbc73"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v1_baseline__run_01",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v1_baseline",
+      "repetition": 1,
+      "prompt_sha256": "73bb468e98dc39ae8e35d2d6b94ba9c7ebff9a940372fc763f4c885cc9818f3b"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v3_timestamp_hidden__run_01",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 1,
+      "prompt_sha256": "760fe92399524b50615625788202eaa42032a305895edad91ef39da614dc488f"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v3_timestamp_hidden__run_02",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 2,
+      "prompt_sha256": "760fe92399524b50615625788202eaa42032a305895edad91ef39da614dc488f"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v1_baseline__run_02",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v1_baseline",
+      "repetition": 2,
+      "prompt_sha256": "73bb468e98dc39ae8e35d2d6b94ba9c7ebff9a940372fc763f4c885cc9818f3b"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v1_baseline__run_03",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v1_baseline",
+      "repetition": 3,
+      "prompt_sha256": "73bb468e98dc39ae8e35d2d6b94ba9c7ebff9a940372fc763f4c885cc9818f3b"
+    },
+    {
+      "experiment_key": "cognitive_psychology__v3_timestamp_hidden__run_03",
+      "dataset_key": "cognitive_psychology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 3,
+      "prompt_sha256": "760fe92399524b50615625788202eaa42032a305895edad91ef39da614dc488f"
+    },
+    {
+      "experiment_key": "computational_biology__v1_baseline__run_01",
+      "dataset_key": "computational_biology",
+      "configuration": "v1_baseline",
+      "repetition": 1,
+      "prompt_sha256": "640943d6f1a146e8653b02bf78189fc05936f0ed32f474b156060a3e978cd6f5"
+    },
+    {
+      "experiment_key": "computational_biology__v3_timestamp_hidden__run_01",
+      "dataset_key": "computational_biology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 1,
+      "prompt_sha256": "058a721de163fd70d82e1a557cb2f1aa7e2054cebecd6141a26656301d7815e3"
+    },
+    {
+      "experiment_key": "computational_biology__v3_timestamp_hidden__run_02",
+      "dataset_key": "computational_biology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 2,
+      "prompt_sha256": "058a721de163fd70d82e1a557cb2f1aa7e2054cebecd6141a26656301d7815e3"
+    },
+    {
+      "experiment_key": "computational_biology__v1_baseline__run_02",
+      "dataset_key": "computational_biology",
+      "configuration": "v1_baseline",
+      "repetition": 2,
+      "prompt_sha256": "640943d6f1a146e8653b02bf78189fc05936f0ed32f474b156060a3e978cd6f5"
+    },
+    {
+      "experiment_key": "computational_biology__v1_baseline__run_03",
+      "dataset_key": "computational_biology",
+      "configuration": "v1_baseline",
+      "repetition": 3,
+      "prompt_sha256": "640943d6f1a146e8653b02bf78189fc05936f0ed32f474b156060a3e978cd6f5"
+    },
+    {
+      "experiment_key": "computational_biology__v3_timestamp_hidden__run_03",
+      "dataset_key": "computational_biology",
+      "configuration": "v3_timestamp_hidden",
+      "repetition": 3,
+      "prompt_sha256": "058a721de163fd70d82e1a557cb2f1aa7e2054cebecd6141a26656301d7815e3"
+    }
+  ],
+  "acceptance_criteria": {
+    "required_successful_experiments": 18,
+    "required_concept_retention": 1.0,
+    "maximum_missing_concepts": 0,
+    "maximum_unknown_concepts": 0,
+    "maximum_duplicate_concepts": 0,
+    "maximum_modified_records": 0,
+    "minimum_candidate_mean_best_f1": 0.9,
+    "maximum_candidate_degradation_pp": 5.0,
+    "required_fingerprint_integrity": true,
+    "required_reference_isolation": true
+  },
+  "evaluation_policy": {
+    "primary_reference": "R001",
+    "alternative_reference": "R002",
+    "reference_selection": "highest_pairwise_f1",
+    "tie_breaking": "reference_list_order",
+    "report_strict_and_best_f1": true,
+    "report_all_reference_scores": true,
+    "verify_full_concept_integrity": true,
+    "reference_metadata_visible_to_model": false,
+    "attempt_selection": "first_valid_successful_attempt",
+    "preserve_failed_attempts": true,
+    "retry_policy": "transient_service_failures_only",
+    "retry_invalid_model_outputs": false,
+    "maximum_logical_attempts_per_experiment": 3,
+    "allow_posthoc_reference_changes": false,
+    "report_inter_run_consistency": true,
+    "production_selection_automatic": false
+  },
+  "totals": {
+    "datasets": 3,
+    "unique_source_concepts": 30,
+    "reference_partitions": 6,
+    "configurations": 2,
+    "repetitions_per_configuration": 3,
+    "planned_experiments": 18,
+    "planned_concept_instances": 180,
+    "planned_pairwise_decisions": 810,
+    "planned_reference_pair_comparisons": 1620,
+    "unique_prompt_fingerprints": 6,
+    "preflight_tests_passed": 39
+  },
+  "limitations": [
+    "Synthetic academic benchmarks.",
+    "No independent expert annotation.",
+    "All datasets use the same structural ambiguity pattern.",
+    "Alternative references may not cover every defensible partition.",
+    "Some individual concepts appeared in earlier development benchmarks.",
+    "Repeated model runs are not independent academic samples.",
+    "Best-reference F1 may favour datasets with more alternatives.",
+    "Prompt fingerprints do not freeze the remote model implementation.",
+    "Acceptance thresholds are engineering criteria rather than statistical significance tests."
+  ],
+  "production_configuration_selected": false,
+  "frozen_at": "2026-12-01T10:13:23.948994+00:00"
+}

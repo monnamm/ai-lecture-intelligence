@@ -1,0 +1,116 @@
+{
+  "experiment_type": "frozen_held_out_topic_grouping",
+  "manifest_version": 1,
+  "model": "gemini-3.5-flash-lite",
+  "configurations": [
+    "v1_baseline",
+    "v3_timestamp_hidden"
+  ],
+  "acceptance_criteria": {
+    "required_successful_experiments": 6,
+    "required_concept_retention": 1.0,
+    "maximum_missing_concepts": 0,
+    "maximum_duplicate_concepts": 0,
+    "maximum_modified_records": 0,
+    "minimum_candidate_mean_f1": 0.9,
+    "minimum_candidate_subject_f1": 0.8,
+    "maximum_mean_degradation_pp": 5.0,
+    "maximum_subject_degradation_pp": 10.0
+  },
+  "datasets": [
+    {
+      "dataset_name": "computational_biology_held_out_v1",
+      "dataset_type": "synthetic_held_out_interleaved",
+      "subject": "Computational Biology",
+      "dataset_path": "evaluation/held_out_datasets/computational_biology.json",
+      "dataset_sha256": "3d82e4918be5734a922a08ca68fa6fabec75d4e41cc9c751a86259fde4c2efd0",
+      "concept_count": 12,
+      "reference_section_count": 3,
+      "reference_pairs": 66,
+      "positive_reference_pairs": 18,
+      "negative_reference_pairs": 48,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "674df1a9caa8977ee030b35d3283661d0300ce87719340802e4126ea2f429924",
+          "characters": 5115
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "a9c9934881a482f721a4631a29ae965c4c47dcbaab4fafa92d80308cfff8d553",
+          "characters": 5525
+        }
+      }
+    },
+    {
+      "dataset_name": "economics_held_out_v1",
+      "dataset_type": "synthetic_held_out_interleaved",
+      "subject": "Economics",
+      "dataset_path": "evaluation/held_out_datasets/economics.json",
+      "dataset_sha256": "dc33c5aee3aa80aa48bf395c800aaca03739e95be644cacfadfefc814f2816ff",
+      "concept_count": 12,
+      "reference_section_count": 3,
+      "reference_pairs": 66,
+      "positive_reference_pairs": 18,
+      "negative_reference_pairs": 48,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "bb9dc8fca0fec56a4d300e01379b1ce276ebb4aa19cf8ae483e54b15bf8623f2",
+          "characters": 5248
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "79d2c4e287e8ec6c3fba1333bf67dab62fc48bc9a022314b98fb0aa2ec4cc3b1",
+          "characters": 5658
+        }
+      }
+    },
+    {
+      "dataset_name": "cognitive_neuroscience_held_out_v1",
+      "dataset_type": "synthetic_held_out_interleaved",
+      "subject": "Cognitive Neuroscience",
+      "dataset_path": "evaluation/held_out_datasets/cognitive_neuroscience.json",
+      "dataset_sha256": "7e5e038937eb376cdf07cf05fd31caff48a1118a70dd8c2c3eade34b8de9e6bc",
+      "concept_count": 12,
+      "reference_section_count": 3,
+      "reference_pairs": 66,
+      "positive_reference_pairs": 18,
+      "negative_reference_pairs": 48,
+      "prompts": {
+        "v1_baseline": {
+          "sha256": "c8f2090109c1ca88a5595c6cfb3d5aa6bfbb84f09d622febc60a672674ee83e1",
+          "characters": 5288
+        },
+        "v3_timestamp_hidden": {
+          "sha256": "c8f079686b208e9394fdcb319d1ce62757519f4ffedccc18d78bd0bbbcbaa762",
+          "characters": 5698
+        }
+      }
+    }
+  ],
+  "source_file_hashes": {
+    "lecture_topic_grouper.py": "a08995476b9cd3e7ac2be405e51e56e7388294adce975a68194c2550ea79edb7",
+    "lecture_topic_grouper_experimental.py": "05df67f0302720e9c578810c56125728cf4ec2744e76d33c092f89fe27791fd7",
+    "lecture_summariser.py": "43b0e04072323564bf033b38f730cb896ee6df3241121d404dc3f98bb55b4503",
+    "evaluation/test_experimental_topic_grouping.py": "a645b32e2942cada7c701f5299d1c58b622dd840435373d1359a3b1cacf794c1",
+    "evaluation/evaluate_topic_grouping.py": "755aeaf075c95bfe027cbc5f7edc0e2b4a50ec2e8a5097a8d885535d69d0cc6d",
+    "evaluation/test_topic_grouping_reproducibility.py": "787571c8c4a5f0100618bf5863667d201b1323ca0188f3cf457827d402d79a15",
+    "evaluation/freeze_held_out_evaluation.py": "357d49f7e75a08fa235ba03789781220f7c0d006e7efe1d6efa310968eb216f1"
+  },
+  "evaluation_policy": {
+    "runs_per_configuration_per_dataset": 1,
+    "selection_policy": "first_successful_validated_result",
+    "preserve_failed_attempts": true,
+    "allow_prompt_tuning_after_results": false,
+    "allow_reference_changes_after_results": false,
+    "allow_dataset_changes_after_results": false
+  },
+  "totals": {
+    "datasets": 3,
+    "unique_concepts": 36,
+    "reference_pairs": 198,
+    "positive_reference_pairs": 54,
+    "negative_reference_pairs": 144,
+    "planned_experiments": 6,
+    "concept_instances": 72,
+    "evaluated_pairs": 396
+  },
+  "frozen_at": "2026-11-30T20:48:56.944264+00:00"
+}

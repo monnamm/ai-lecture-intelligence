@@ -1,0 +1,148 @@
+{
+  "experiment_type": "chronology_robustness",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "datasets": [
+    {
+      "dataset_key": "ml",
+      "subject": "Machine Learning",
+      "dataset_name": "machine_learning_topic_grouping_v1_chronology_seed_42",
+      "seed": 42,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/ml_seed_42.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 9,
+        "changed_timestamp_rate": 1.0
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "subject": "Machine Learning",
+      "dataset_name": "machine_learning_topic_grouping_v1_chronology_seed_123",
+      "seed": 123,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/ml_seed_123.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 8,
+        "changed_timestamp_rate": 0.8888888888888888
+      }
+    },
+    {
+      "dataset_key": "ml",
+      "subject": "Machine Learning",
+      "dataset_name": "machine_learning_topic_grouping_v1_chronology_seed_2026",
+      "seed": 2026,
+      "source_path": "evaluation/ml_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/ml_seed_2026.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 8,
+        "changed_timestamp_rate": 0.8888888888888888
+      }
+    },
+    {
+      "dataset_key": "os",
+      "subject": "Operating Systems",
+      "dataset_name": "operating_systems_topic_grouping_v1_chronology_seed_42",
+      "seed": 42,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/os_seed_42.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 9,
+        "changed_timestamp_rate": 1.0
+      }
+    },
+    {
+      "dataset_key": "os",
+      "subject": "Operating Systems",
+      "dataset_name": "operating_systems_topic_grouping_v1_chronology_seed_123",
+      "seed": 123,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/os_seed_123.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 8,
+        "changed_timestamp_rate": 0.8888888888888888
+      }
+    },
+    {
+      "dataset_key": "os",
+      "subject": "Operating Systems",
+      "dataset_name": "operating_systems_topic_grouping_v1_chronology_seed_2026",
+      "seed": 2026,
+      "source_path": "evaluation/os_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/os_seed_2026.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 9,
+        "preserved_pair_relationships": 36,
+        "changed_timestamps": 8,
+        "changed_timestamp_rate": 0.8888888888888888
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "subject": "Psychology",
+      "dataset_name": "psychology_topic_grouping_v1_chronology_seed_42",
+      "seed": 42,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/psychology_seed_42.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "preserved_pair_relationships": 45,
+        "changed_timestamps": 9,
+        "changed_timestamp_rate": 0.9
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "subject": "Psychology",
+      "dataset_name": "psychology_topic_grouping_v1_chronology_seed_123",
+      "seed": 123,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/psychology_seed_123.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "preserved_pair_relationships": 45,
+        "changed_timestamps": 9,
+        "changed_timestamp_rate": 0.9
+      }
+    },
+    {
+      "dataset_key": "psychology",
+      "subject": "Psychology",
+      "dataset_name": "psychology_topic_grouping_v1_chronology_seed_2026",
+      "seed": 2026,
+      "source_path": "evaluation/psychology_topic_grouping_eval.json",
+      "variant_path": "evaluation/robustness_datasets/chronology/psychology_seed_2026.json",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "preserved_pair_relationships": 45,
+        "changed_timestamps": 7,
+        "changed_timestamp_rate": 0.7
+      }
+    }
+  ],
+  "variant_count": 9,
+  "total_concept_instances": 84,
+  "total_preserved_pair_relationships": 351
+}

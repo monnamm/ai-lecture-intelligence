@@ -1,0 +1,41 @@
+
+{
+  "lecture_id": "automata_eval_001",
+  "topic": "Finite Automata",
+  "language": "he",
+  "transcript": [
+    {
+      "timestamp": "00:00:10",
+      "text": "היום נלמד על אוטומטים סופיים."
+    },
+    {
+      "timestamp": "00:00:25",
+      "text": "אוטומט סופי הוא מודל חישובי עם מספר סופי של מצבים."
+    },
+    {
+      "timestamp": "00:00:45",
+      "text": "המעבר בין המצבים תלוי בקלט ובפונקציית המעברים."
+    },
+    {
+      "timestamp": "00:01:10",
+      "text": "מצב מקבל קובע האם המילה שייכת לשפה."
+    }
+  ],
+  "expected_concepts": [
+    {
+      "concept_id": "finite_automaton",
+      "concept": "אוטומט סופי",
+      "timestamp": "00:00:25"
+    },
+    {
+      "concept_id": "state_transition",
+      "concept": "מעבר בין מצבים",
+      "timestamp": "00:00:45"
+    },
+    {
+      "concept_id": "accepting_state",
+      "concept": "מצב מקבל",
+      "timestamp": "00:01:10"
+    }
+  ]
+}

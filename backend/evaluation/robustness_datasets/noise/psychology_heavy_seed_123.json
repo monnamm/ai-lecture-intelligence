@@ -1,0 +1,632 @@
+{
+  "dataset_name": "psychology_topic_grouping_v1_noise_heavy_seed_123",
+  "dataset_type": "synthetic_explanation_noise",
+  "subject": "Psychology",
+  "chunk_count": 4,
+  "total_concepts": 10,
+  "explained_concepts": [
+    {
+      "concept": "זיכרון עבודה",
+      "explanation": "זיכרון עודה הוא מערכת קוגניטיבית זאת אומרת בעלת קיבולת מוגבלת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע מידע לצורך בצוע משמיות.",
+      "timestamp": "00:01:12",
+      "classification": "explained"
+    },
+    {
+      "concept": "התניה קלאסית",
+      "explanation": "התנה קלאסית היא אה תהליך למדה שבו גירוי אה שהיה נטרלי רוכש יוכלת לעורר תגובה בעקות יצירת קשר עם גירוי אחר.",
+      "timestamp": "00:02:48",
+      "classification": "explained"
+    },
+    {
+      "concept": "קשב סלקטיבי",
+      "explanation": "קשב סלקטיבי מאפשר למערכת הקוגניטיבית להתקד במידע רלוונטי רלוונטי תוך אממ סינון גירויים שאינם שאינם רלווטיים למשימה.",
+      "timestamp": "00:04:15",
+      "classification": "explained"
+    },
+    {
+      "concept": "קונפורמיות",
+      "explanation": "קונפורמיות היא שינוי בהתנהגות או בעצם בעמדות של אדם בעבות לחץ חבתי ממשי ממשי או נפתס מצד הקבוצה הקבוצה.",
+      "timestamp": "00:05:37",
+      "classification": "explained"
+    },
+    {
+      "concept": "התניה אופרנטית",
+      "explanation": "התניה אורנטית היא תהליך למידה שבו ההסתברות להועת התנגות משנתה בהתם לתוצאות המתרחשות בעקבות אותה אותה התנהגות.",
+      "timestamp": "00:07:23",
+      "classification": "explained"
+    },
+    {
+      "concept": "חיזוק חיובי",
+      "explanation": "חיזוק חיובי הוא הוספת גריוי בעקבות התנהגות באופן כאילו שמגדיל את אה ההסתברות להופעת אתה התנהגות אממ בעתיד.",
+      "timestamp": "00:08:51",
+      "classification": "explained"
+    },
+    {
+      "concept": "זיכרון לטווח ארוך",
+      "explanation": "אה זיכרון לטווח ארוך מאפשר אחסן מיע, ידע ווויות לאורך פרקי זמן ממושכים, אה בניגוד להחזקה אה הזמנית של מידע אה בזיכרון עבודה.",
+      "timestamp": "00:11:06",
+      "classification": "explained"
+    },
+    {
+      "concept": "השפעה חברתית נורמטיבית",
+      "explanation": "בעצם השפעה חברתית נורמטיבית מתרחשת כשר אדם אה מתאים את התנהגותו לצייפות הקבצוה מתוך רצון להשתייך ולהימנע מדחייה חרתית.",
+      "timestamp": "00:13:42",
+      "classification": "explained"
+    },
+    {
+      "concept": "עומס קוגניטיבי",
+      "explanation": "עומס קוגניטיבי מתייחס מתייחס לדרישות בעצם המוטלות על משאבי זיכורן העבודה בעת עיבוד עיבוד מידע וביצוע משמות.",
+      "timestamp": "00:15:18",
+      "classification": "explained"
+    },
+    {
+      "concept": "דיסוננס קוגניטיבי",
+      "explanation": "דיסננס קוגניטיבי הוא מצב של אי כאילו נוחות פסיכולוגית הנובע מחוסר עקביות עקביות בין אה אמונות, עמדות או התנהגיוות, ועשוי להוביל להוביל לשניוי עמדות.",
+      "timestamp": "00:18:34",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "תהליכים קוגניטיביים וזיכרון",
+      "concept_ids": [
+        "C001",
+        "C003",
+        "C007",
+        "C009"
+      ]
+    },
+    {
+      "title": "למידה התנהגותית והתניה",
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "title": "פסיכולוגיה חברתית ועמדות",
+      "concept_ids": [
+        "C004",
+        "C008",
+        "C010"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "explanation_noise",
+    "source_dataset": "psychology_topic_grouping_v1",
+    "noise_level": "heavy",
+    "seed": 123,
+    "target_noise_rate": 0.35,
+    "original_word_count": 168,
+    "requested_operations": 60,
+    "applied_operations": 60,
+    "modified_explanations": 10,
+    "realised_noise_rate": 0.35714285714285715,
+    "concept_changes": [
+      {
+        "concept": "זיכרון עבודה",
+        "timestamp": "00:01:12",
+        "classification_key": "explained_concepts",
+        "original_text": "זיכרון עבודה הוא מערכת קוגניטיבית בעלת קיבולת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע לצורך ביצוע משימות.",
+        "perturbed_text": "זיכרון עודה הוא מערכת קוגניטיבית זאת אומרת בעלת קיבולת מוגבלת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע מידע לצורך בצוע משמיות.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 18,
+        "eligible_word_count": 16,
+        "requested_operations": 6,
+        "applied_operations": 6,
+        "realised_noise_rate": 0.3333333333333333,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "character_deletion",
+            "original": "עבודה",
+            "replacement": "עודה"
+          },
+          {
+            "token_position": 10,
+            "operation": "filler_insertion",
+            "original": "בעלת",
+            "replacement": "זאת אומרת בעלת"
+          },
+          {
+            "token_position": 14,
+            "operation": "word_repetition",
+            "original": "מוגבלת",
+            "replacement": "מוגבלת מוגבלת"
+          },
+          {
+            "token_position": 28,
+            "operation": "word_repetition",
+            "original": "מידע",
+            "replacement": "מידע מידע"
+          },
+          {
+            "token_position": 32,
+            "operation": "character_deletion",
+            "original": "ביצוע",
+            "replacement": "בצוע"
+          },
+          {
+            "token_position": 34,
+            "operation": "character_transposition",
+            "original": "משימות",
+            "replacement": "משמיות"
+          }
+        ]
+      },
+      {
+        "concept": "התניה קלאסית",
+        "timestamp": "00:02:48",
+        "classification_key": "explained_concepts",
+        "original_text": "התניה קלאסית היא תהליך למידה שבו גירוי שהיה ניטרלי רוכש יכולת לעורר תגובה בעקבות יצירת קשר עם גירוי אחר.",
+        "perturbed_text": "התנה קלאסית היא אה תהליך למדה שבו גירוי אה שהיה נטרלי רוכש יוכלת לעורר תגובה בעקות יצירת קשר עם גירוי אחר.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 19,
+        "eligible_word_count": 14,
+        "requested_operations": 7,
+        "applied_operations": 7,
+        "realised_noise_rate": 0.3684210526315789,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "character_deletion",
+            "original": "התניה",
+            "replacement": "התנה"
+          },
+          {
+            "token_position": 6,
+            "operation": "filler_insertion",
+            "original": "תהליך",
+            "replacement": "אה תהליך"
+          },
+          {
+            "token_position": 8,
+            "operation": "character_deletion",
+            "original": "למידה",
+            "replacement": "למדה"
+          },
+          {
+            "token_position": 14,
+            "operation": "filler_insertion",
+            "original": "שהיה",
+            "replacement": "אה שהיה"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_deletion",
+            "original": "ניטרלי",
+            "replacement": "נטרלי"
+          },
+          {
+            "token_position": 20,
+            "operation": "character_transposition",
+            "original": "יכולת",
+            "replacement": "יוכלת"
+          },
+          {
+            "token_position": 26,
+            "operation": "character_deletion",
+            "original": "בעקבות",
+            "replacement": "בעקות"
+          }
+        ]
+      },
+      {
+        "concept": "קשב סלקטיבי",
+        "timestamp": "00:04:15",
+        "classification_key": "explained_concepts",
+        "original_text": "קשב סלקטיבי מאפשר למערכת הקוגניטיבית להתמקד במידע רלוונטי תוך סינון גירויים שאינם רלוונטיים למשימה.",
+        "perturbed_text": "קשב סלקטיבי מאפשר למערכת הקוגניטיבית להתקד במידע רלוונטי רלוונטי תוך אממ סינון גירויים שאינם שאינם רלווטיים למשימה.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 14,
+        "eligible_word_count": 12,
+        "requested_operations": 5,
+        "applied_operations": 5,
+        "realised_noise_rate": 0.35714285714285715,
+        "changes": [
+          {
+            "token_position": 10,
+            "operation": "character_deletion",
+            "original": "להתמקד",
+            "replacement": "להתקד"
+          },
+          {
+            "token_position": 14,
+            "operation": "word_repetition",
+            "original": "רלוונטי",
+            "replacement": "רלוונטי רלוונטי"
+          },
+          {
+            "token_position": 18,
+            "operation": "filler_insertion",
+            "original": "סינון",
+            "replacement": "אממ סינון"
+          },
+          {
+            "token_position": 22,
+            "operation": "word_repetition",
+            "original": "שאינם",
+            "replacement": "שאינם שאינם"
+          },
+          {
+            "token_position": 24,
+            "operation": "character_deletion",
+            "original": "רלוונטיים",
+            "replacement": "רלווטיים"
+          }
+        ]
+      },
+      {
+        "concept": "קונפורמיות",
+        "timestamp": "00:05:37",
+        "classification_key": "explained_concepts",
+        "original_text": "קונפורמיות היא שינוי בהתנהגות או בעמדות של אדם בעקבות לחץ חברתי ממשי או נתפס מצד הקבוצה.",
+        "perturbed_text": "קונפורמיות היא שינוי בהתנהגות או בעצם בעמדות של אדם בעבות לחץ חבתי ממשי ממשי או נפתס מצד הקבוצה הקבוצה.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 16,
+        "eligible_word_count": 9,
+        "requested_operations": 6,
+        "applied_operations": 6,
+        "realised_noise_rate": 0.375,
+        "changes": [
+          {
+            "token_position": 10,
+            "operation": "filler_insertion",
+            "original": "בעמדות",
+            "replacement": "בעצם בעמדות"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_deletion",
+            "original": "בעקבות",
+            "replacement": "בעבות"
+          },
+          {
+            "token_position": 20,
+            "operation": "character_deletion",
+            "original": "חברתי",
+            "replacement": "חבתי"
+          },
+          {
+            "token_position": 22,
+            "operation": "word_repetition",
+            "original": "ממשי",
+            "replacement": "ממשי ממשי"
+          },
+          {
+            "token_position": 26,
+            "operation": "character_transposition",
+            "original": "נתפס",
+            "replacement": "נפתס"
+          },
+          {
+            "token_position": 30,
+            "operation": "word_repetition",
+            "original": "הקבוצה",
+            "replacement": "הקבוצה הקבוצה"
+          }
+        ]
+      },
+      {
+        "concept": "התניה אופרנטית",
+        "timestamp": "00:07:23",
+        "classification_key": "explained_concepts",
+        "original_text": "התניה אופרנטית היא תהליך למידה שבו ההסתברות להופעת התנהגות משתנה בהתאם לתוצאות המתרחשות בעקבות אותה התנהגות.",
+        "perturbed_text": "התניה אורנטית היא תהליך למידה שבו ההסתברות להועת התנגות משנתה בהתם לתוצאות המתרחשות בעקבות אותה אותה התנהגות.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 16,
+        "eligible_word_count": 14,
+        "requested_operations": 6,
+        "applied_operations": 6,
+        "realised_noise_rate": 0.375,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "character_deletion",
+            "original": "אופרנטית",
+            "replacement": "אורנטית"
+          },
+          {
+            "token_position": 14,
+            "operation": "character_deletion",
+            "original": "להופעת",
+            "replacement": "להועת"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_deletion",
+            "original": "התנהגות",
+            "replacement": "התנגות"
+          },
+          {
+            "token_position": 18,
+            "operation": "character_transposition",
+            "original": "משתנה",
+            "replacement": "משנתה"
+          },
+          {
+            "token_position": 20,
+            "operation": "character_deletion",
+            "original": "בהתאם",
+            "replacement": "בהתם"
+          },
+          {
+            "token_position": 28,
+            "operation": "word_repetition",
+            "original": "אותה",
+            "replacement": "אותה אותה"
+          }
+        ]
+      },
+      {
+        "concept": "חיזוק חיובי",
+        "timestamp": "00:08:51",
+        "classification_key": "explained_concepts",
+        "original_text": "חיזוק חיובי הוא הוספת גירוי בעקבות התנהגות באופן שמגדיל את ההסתברות להופעת אותה התנהגות בעתיד.",
+        "perturbed_text": "חיזוק חיובי הוא הוספת גריוי בעקבות התנהגות באופן כאילו שמגדיל את אה ההסתברות להופעת אתה התנהגות אממ בעתיד.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 5,
+        "applied_operations": 5,
+        "realised_noise_rate": 0.3333333333333333,
+        "changes": [
+          {
+            "token_position": 8,
+            "operation": "character_transposition",
+            "original": "גירוי",
+            "replacement": "גריוי"
+          },
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "שמגדיל",
+            "replacement": "כאילו שמגדיל"
+          },
+          {
+            "token_position": 20,
+            "operation": "filler_insertion",
+            "original": "ההסתברות",
+            "replacement": "אה ההסתברות"
+          },
+          {
+            "token_position": 24,
+            "operation": "character_deletion",
+            "original": "אותה",
+            "replacement": "אתה"
+          },
+          {
+            "token_position": 28,
+            "operation": "filler_insertion",
+            "original": "בעתיד",
+            "replacement": "אממ בעתיד"
+          }
+        ]
+      },
+      {
+        "concept": "זיכרון לטווח ארוך",
+        "timestamp": "00:11:06",
+        "classification_key": "explained_concepts",
+        "original_text": "זיכרון לטווח ארוך מאפשר אחסון מידע, ידע וחוויות לאורך פרקי זמן ממושכים, בניגוד להחזקה הזמנית של מידע בזיכרון עבודה.",
+        "perturbed_text": "אה זיכרון לטווח ארוך מאפשר אחסן מיע, ידע ווויות לאורך פרקי זמן ממושכים, אה בניגוד להחזקה אה הזמנית של מידע אה בזיכרון עבודה.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 19,
+        "eligible_word_count": 16,
+        "requested_operations": 7,
+        "applied_operations": 7,
+        "realised_noise_rate": 0.3684210526315789,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "filler_insertion",
+            "original": "זיכרון",
+            "replacement": "אה זיכרון"
+          },
+          {
+            "token_position": 8,
+            "operation": "character_deletion",
+            "original": "אחסון",
+            "replacement": "אחסן"
+          },
+          {
+            "token_position": 10,
+            "operation": "character_deletion",
+            "original": "מידע",
+            "replacement": "מיע"
+          },
+          {
+            "token_position": 15,
+            "operation": "character_deletion",
+            "original": "וחוויות",
+            "replacement": "ווויות"
+          },
+          {
+            "token_position": 26,
+            "operation": "filler_insertion",
+            "original": "בניגוד",
+            "replacement": "אה בניגוד"
+          },
+          {
+            "token_position": 30,
+            "operation": "filler_insertion",
+            "original": "הזמנית",
+            "replacement": "אה הזמנית"
+          },
+          {
+            "token_position": 36,
+            "operation": "filler_insertion",
+            "original": "בזיכרון",
+            "replacement": "אה בזיכרון"
+          }
+        ]
+      },
+      {
+        "concept": "השפעה חברתית נורמטיבית",
+        "timestamp": "00:13:42",
+        "classification_key": "explained_concepts",
+        "original_text": "השפעה חברתית נורמטיבית מתרחשת כאשר אדם מתאים את התנהגותו לציפיות הקבוצה מתוך רצון להשתייך ולהימנע מדחייה חברתית.",
+        "perturbed_text": "בעצם השפעה חברתית נורמטיבית מתרחשת כשר אדם אה מתאים את התנהגותו לצייפות הקבצוה מתוך רצון להשתייך ולהימנע מדחייה חרתית.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 17,
+        "eligible_word_count": 15,
+        "requested_operations": 6,
+        "applied_operations": 6,
+        "realised_noise_rate": 0.35294117647058826,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "filler_insertion",
+            "original": "השפעה",
+            "replacement": "בעצם השפעה"
+          },
+          {
+            "token_position": 8,
+            "operation": "character_deletion",
+            "original": "כאשר",
+            "replacement": "כשר"
+          },
+          {
+            "token_position": 12,
+            "operation": "filler_insertion",
+            "original": "מתאים",
+            "replacement": "אה מתאים"
+          },
+          {
+            "token_position": 18,
+            "operation": "character_transposition",
+            "original": "לציפיות",
+            "replacement": "לצייפות"
+          },
+          {
+            "token_position": 20,
+            "operation": "character_transposition",
+            "original": "הקבוצה",
+            "replacement": "הקבצוה"
+          },
+          {
+            "token_position": 32,
+            "operation": "character_deletion",
+            "original": "חברתית",
+            "replacement": "חרתית"
+          }
+        ]
+      },
+      {
+        "concept": "עומס קוגניטיבי",
+        "timestamp": "00:15:18",
+        "classification_key": "explained_concepts",
+        "original_text": "עומס קוגניטיבי מתייחס לדרישות המוטלות על משאבי זיכרון העבודה בעת עיבוד מידע וביצוע משימות.",
+        "perturbed_text": "עומס קוגניטיבי מתייחס מתייחס לדרישות בעצם המוטלות על משאבי זיכורן העבודה בעת עיבוד עיבוד מידע וביצוע משמות.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 14,
+        "eligible_word_count": 12,
+        "requested_operations": 5,
+        "applied_operations": 5,
+        "realised_noise_rate": 0.35714285714285715,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "word_repetition",
+            "original": "מתייחס",
+            "replacement": "מתייחס מתייחס"
+          },
+          {
+            "token_position": 8,
+            "operation": "filler_insertion",
+            "original": "המוטלות",
+            "replacement": "בעצם המוטלות"
+          },
+          {
+            "token_position": 14,
+            "operation": "character_transposition",
+            "original": "זיכרון",
+            "replacement": "זיכורן"
+          },
+          {
+            "token_position": 20,
+            "operation": "word_repetition",
+            "original": "עיבוד",
+            "replacement": "עיבוד עיבוד"
+          },
+          {
+            "token_position": 26,
+            "operation": "character_deletion",
+            "original": "משימות",
+            "replacement": "משמות"
+          }
+        ]
+      },
+      {
+        "concept": "דיסוננס קוגניטיבי",
+        "timestamp": "00:18:34",
+        "classification_key": "explained_concepts",
+        "original_text": "דיסוננס קוגניטיבי הוא מצב של אי נוחות פסיכולוגית הנובע מחוסר עקביות בין אמונות, עמדות או התנהגויות, ועשוי להוביל לשינוי עמדות.",
+        "perturbed_text": "דיסננס קוגניטיבי הוא מצב של אי כאילו נוחות פסיכולוגית הנובע מחוסר עקביות עקביות בין אה אמונות, עמדות או התנהגיוות, ועשוי להוביל להוביל לשניוי עמדות.",
+        "noise_level": "heavy",
+        "target_noise_rate": 0.35,
+        "original_word_count": 20,
+        "eligible_word_count": 14,
+        "requested_operations": 7,
+        "applied_operations": 7,
+        "realised_noise_rate": 0.35,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "character_deletion",
+            "original": "דיסוננס",
+            "replacement": "דיסננס"
+          },
+          {
+            "token_position": 12,
+            "operation": "filler_insertion",
+            "original": "נוחות",
+            "replacement": "כאילו נוחות"
+          },
+          {
+            "token_position": 20,
+            "operation": "word_repetition",
+            "original": "עקביות",
+            "replacement": "עקביות עקביות"
+          },
+          {
+            "token_position": 24,
+            "operation": "filler_insertion",
+            "original": "אמונות",
+            "replacement": "אה אמונות"
+          },
+          {
+            "token_position": 31,
+            "operation": "character_transposition",
+            "original": "התנהגויות",
+            "replacement": "התנהגיוות"
+          },
+          {
+            "token_position": 36,
+            "operation": "word_repetition",
+            "original": "להוביל",
+            "replacement": "להוביל להוביל"
+          },
+          {
+            "token_position": 38,
+            "operation": "character_transposition",
+            "original": "לשינוי",
+            "replacement": "לשניוי"
+          }
+        ]
+      }
+    ]
+  }
+}

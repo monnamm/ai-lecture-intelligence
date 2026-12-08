@@ -1,0 +1,435 @@
+{
+  "dataset_name": "operating_systems_topic_grouping_v1_noise_moderate_seed_2026",
+  "dataset_type": "synthetic_explanation_noise",
+  "subject": "Operating Systems",
+  "chunk_count": 3,
+  "total_concepts": 9,
+  "explained_concepts": [
+    {
+      "concept": "תהליך",
+      "explanation": "תהליך הוא מפע של תוכנית הנמצאת בביצוע, זאת אומרת הכולל מרחב כתובות, זאת אומרת משאבים ומצב ביצוע.",
+      "timestamp": "00:01:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "זיכרון וירטואלי",
+      "explanation": "זכרון וירטואלי מספק לכל תהליך תהליך מרחב כתובות לוגי ומאפר מיפוי בין כתובות וירטואליות לכתובות פיזיות.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "מצב מרוץ",
+      "explanation": "מצב מרוץ מרוץ מתרחש כאשר תוצאת החישוב תלויה בסדר הבציוע של פעולות מקביליות הניגשות הניגשות למשאב משותף.",
+      "timestamp": "00:03:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "תזמון תהליכים",
+      "explanation": "מתזמן התהליכים בוחר איזה תהליך מון יקל את זמן המעבד בהתאם למדיניות התזמון של מערכת ההפעלה ההפעלה.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "טבלת דפים",
+      "explanation": "טבלת דפים משמשת משמשת לתרגום מספרי דפים וירטואליים למסרות בזיכרון הפיזי וכוללת וכוללת מידע על הרשאות וגישה.",
+      "timestamp": "00:07:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "מנעול Mutex",
+      "explanation": "מנעול Mutex אה מאפשר ליחידת ביצוע אחת בלבד להחזיק זאת אומרת במנעול בכל רגע, כאילו ובכך מגן על קטע קריטי מפני גישה מקבילית מקבילית לא מבוקרת.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "החלפת הקשר",
+      "explanation": "בהחלפת הקשר מערכת ההפעלה שומרת את מצב הביצוע של התליך הונכחי ומשחזת את כאילו המצב של יחידת הביצוע הבאה.",
+      "timestamp": "00:11:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "תקלה בדף Page Fault",
+      "explanation": "תקלה בדף כאילו מתרחשת כאשר גישה גישה בעצם לכתובת וירטואלית אינה כאילו יכולה להסתיים באמצעות המיפוי הנוכחי ודורשת טיפול של מערכת ההפעלה.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "סמפור",
+      "explanation": "סמפור הוא מנגנון סנכרון הבוסס על מנוה ופעולות בעצם אטומיות, המשמש לתיאום בין יחידות ביצוע ולבקרת גשיה למשאבים משותפים.",
+      "timestamp": "00:13:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "ניהול ותזמון תהליכים",
+      "concept_ids": [
+        "C001",
+        "C004",
+        "C007"
+      ]
+    },
+    {
+      "title": "ניהול זיכרון וירטואלי",
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C008"
+      ]
+    },
+    {
+      "title": "סנכרון וגישה למשאבים משותפים",
+      "concept_ids": [
+        "C003",
+        "C006",
+        "C009"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "explanation_noise",
+    "source_dataset": "operating_systems_topic_grouping_v1",
+    "noise_level": "moderate",
+    "seed": 2026,
+    "target_noise_rate": 0.2,
+    "original_word_count": 149,
+    "requested_operations": 31,
+    "applied_operations": 31,
+    "modified_explanations": 9,
+    "realised_noise_rate": 0.2080536912751678,
+    "concept_changes": [
+      {
+        "concept": "תהליך",
+        "timestamp": "00:01:00",
+        "classification_key": "explained_concepts",
+        "original_text": "תהליך הוא מופע של תוכנית הנמצאת בביצוע, הכולל מרחב כתובות, משאבים ומצב ביצוע.",
+        "perturbed_text": "תהליך הוא מפע של תוכנית הנמצאת בביצוע, זאת אומרת הכולל מרחב כתובות, זאת אומרת משאבים ומצב ביצוע.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 13,
+        "eligible_word_count": 11,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.23076923076923078,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "character_deletion",
+            "original": "מופע",
+            "replacement": "מפע"
+          },
+          {
+            "token_position": 15,
+            "operation": "filler_insertion",
+            "original": "הכולל",
+            "replacement": "זאת אומרת הכולל"
+          },
+          {
+            "token_position": 22,
+            "operation": "filler_insertion",
+            "original": "משאבים",
+            "replacement": "זאת אומרת משאבים"
+          }
+        ]
+      },
+      {
+        "concept": "זיכרון וירטואלי",
+        "timestamp": "00:02:00",
+        "classification_key": "explained_concepts",
+        "original_text": "זיכרון וירטואלי מספק לכל תהליך מרחב כתובות לוגי ומאפשר מיפוי בין כתובות וירטואליות לכתובות פיזיות.",
+        "perturbed_text": "זכרון וירטואלי מספק לכל תהליך תהליך מרחב כתובות לוגי ומאפר מיפוי בין כתובות וירטואליות לכתובות פיזיות.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "character_deletion",
+            "original": "זיכרון",
+            "replacement": "זכרון"
+          },
+          {
+            "token_position": 8,
+            "operation": "word_repetition",
+            "original": "תהליך",
+            "replacement": "תהליך תהליך"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_deletion",
+            "original": "ומאפשר",
+            "replacement": "ומאפר"
+          }
+        ]
+      },
+      {
+        "concept": "מצב מרוץ",
+        "timestamp": "00:03:00",
+        "classification_key": "explained_concepts",
+        "original_text": "מצב מרוץ מתרחש כאשר תוצאת החישוב תלויה בסדר הביצוע של פעולות מקביליות הניגשות למשאב משותף.",
+        "perturbed_text": "מצב מרוץ מרוץ מתרחש כאשר תוצאת החישוב תלויה בסדר הבציוע של פעולות מקביליות הניגשות הניגשות למשאב משותף.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "word_repetition",
+            "original": "מרוץ",
+            "replacement": "מרוץ מרוץ"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_transposition",
+            "original": "הביצוע",
+            "replacement": "הבציוע"
+          },
+          {
+            "token_position": 24,
+            "operation": "word_repetition",
+            "original": "הניגשות",
+            "replacement": "הניגשות הניגשות"
+          }
+        ]
+      },
+      {
+        "concept": "תזמון תהליכים",
+        "timestamp": "00:06:00",
+        "classification_key": "explained_concepts",
+        "original_text": "מתזמן התהליכים בוחר איזה תהליך מוכן יקבל את זמן המעבד בהתאם למדיניות התזמון של מערכת ההפעלה.",
+        "perturbed_text": "מתזמן התהליכים בוחר איזה תהליך מון יקל את זמן המעבד בהתאם למדיניות התזמון של מערכת ההפעלה ההפעלה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 16,
+        "eligible_word_count": 13,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.1875,
+        "changes": [
+          {
+            "token_position": 10,
+            "operation": "character_deletion",
+            "original": "מוכן",
+            "replacement": "מון"
+          },
+          {
+            "token_position": 12,
+            "operation": "character_deletion",
+            "original": "יקבל",
+            "replacement": "יקל"
+          },
+          {
+            "token_position": 30,
+            "operation": "word_repetition",
+            "original": "ההפעלה",
+            "replacement": "ההפעלה ההפעלה"
+          }
+        ]
+      },
+      {
+        "concept": "טבלת דפים",
+        "timestamp": "00:07:00",
+        "classification_key": "explained_concepts",
+        "original_text": "טבלת דפים משמשת לתרגום מספרי דפים וירטואליים למסגרות בזיכרון הפיזי וכוללת מידע על הרשאות וגישה.",
+        "perturbed_text": "טבלת דפים משמשת משמשת לתרגום מספרי דפים וירטואליים למסרות בזיכרון הפיזי וכוללת וכוללת מידע על הרשאות וגישה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 15,
+        "eligible_word_count": 14,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "word_repetition",
+            "original": "משמשת",
+            "replacement": "משמשת משמשת"
+          },
+          {
+            "token_position": 14,
+            "operation": "character_deletion",
+            "original": "למסגרות",
+            "replacement": "למסרות"
+          },
+          {
+            "token_position": 20,
+            "operation": "word_repetition",
+            "original": "וכוללת",
+            "replacement": "וכוללת וכוללת"
+          }
+        ]
+      },
+      {
+        "concept": "מנעול Mutex",
+        "timestamp": "00:08:00",
+        "classification_key": "explained_concepts",
+        "original_text": "מנעול Mutex מאפשר ליחידת ביצוע אחת בלבד להחזיק במנעול בכל רגע, ובכך מגן על קטע קריטי מפני גישה מקבילית לא מבוקרת.",
+        "perturbed_text": "מנעול Mutex אה מאפשר ליחידת ביצוע אחת בלבד להחזיק זאת אומרת במנעול בכל רגע, כאילו ובכך מגן על קטע קריטי מפני גישה מקבילית מקבילית לא מבוקרת.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 21,
+        "eligible_word_count": 13,
+        "requested_operations": 4,
+        "applied_operations": 4,
+        "realised_noise_rate": 0.19047619047619047,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "filler_insertion",
+            "original": "מאפשר",
+            "replacement": "אה מאפשר"
+          },
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "במנעול",
+            "replacement": "זאת אומרת במנעול"
+          },
+          {
+            "token_position": 23,
+            "operation": "filler_insertion",
+            "original": "ובכך",
+            "replacement": "כאילו ובכך"
+          },
+          {
+            "token_position": 37,
+            "operation": "word_repetition",
+            "original": "מקבילית",
+            "replacement": "מקבילית מקבילית"
+          }
+        ]
+      },
+      {
+        "concept": "החלפת הקשר",
+        "timestamp": "00:11:00",
+        "classification_key": "explained_concepts",
+        "original_text": "בהחלפת הקשר מערכת ההפעלה שומרת את מצב הביצוע של התהליך הנוכחי ומשחזרת את המצב של יחידת הביצוע הבאה.",
+        "perturbed_text": "בהחלפת הקשר מערכת ההפעלה שומרת את מצב הביצוע של התליך הונכחי ומשחזת את כאילו המצב של יחידת הביצוע הבאה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 18,
+        "eligible_word_count": 13,
+        "requested_operations": 4,
+        "applied_operations": 4,
+        "realised_noise_rate": 0.2222222222222222,
+        "changes": [
+          {
+            "token_position": 18,
+            "operation": "character_deletion",
+            "original": "התהליך",
+            "replacement": "התליך"
+          },
+          {
+            "token_position": 20,
+            "operation": "character_transposition",
+            "original": "הנוכחי",
+            "replacement": "הונכחי"
+          },
+          {
+            "token_position": 22,
+            "operation": "character_deletion",
+            "original": "ומשחזרת",
+            "replacement": "ומשחזת"
+          },
+          {
+            "token_position": 26,
+            "operation": "filler_insertion",
+            "original": "המצב",
+            "replacement": "כאילו המצב"
+          }
+        ]
+      },
+      {
+        "concept": "תקלה בדף Page Fault",
+        "timestamp": "00:12:00",
+        "classification_key": "explained_concepts",
+        "original_text": "תקלה בדף מתרחשת כאשר גישה לכתובת וירטואלית אינה יכולה להסתיים באמצעות המיפוי הנוכחי ודורשת טיפול של מערכת ההפעלה.",
+        "perturbed_text": "תקלה בדף כאילו מתרחשת כאשר גישה גישה בעצם לכתובת וירטואלית אינה כאילו יכולה להסתיים באמצעות המיפוי הנוכחי ודורשת טיפול של מערכת ההפעלה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 18,
+        "eligible_word_count": 16,
+        "requested_operations": 4,
+        "applied_operations": 4,
+        "realised_noise_rate": 0.2222222222222222,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "filler_insertion",
+            "original": "מתרחשת",
+            "replacement": "כאילו מתרחשת"
+          },
+          {
+            "token_position": 8,
+            "operation": "word_repetition",
+            "original": "גישה",
+            "replacement": "גישה גישה"
+          },
+          {
+            "token_position": 10,
+            "operation": "filler_insertion",
+            "original": "לכתובת",
+            "replacement": "בעצם לכתובת"
+          },
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "יכולה",
+            "replacement": "כאילו יכולה"
+          }
+        ]
+      },
+      {
+        "concept": "סמפור",
+        "timestamp": "00:13:00",
+        "classification_key": "explained_concepts",
+        "original_text": "סמפור הוא מנגנון סנכרון המבוסס על מונה ופעולות אטומיות, המשמש לתיאום בין יחידות ביצוע ולבקרת גישה למשאבים משותפים.",
+        "perturbed_text": "סמפור הוא מנגנון סנכרון הבוסס על מנוה ופעולות בעצם אטומיות, המשמש לתיאום בין יחידות ביצוע ולבקרת גשיה למשאבים משותפים.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 18,
+        "eligible_word_count": 15,
+        "requested_operations": 4,
+        "applied_operations": 4,
+        "realised_noise_rate": 0.2222222222222222,
+        "changes": [
+          {
+            "token_position": 8,
+            "operation": "character_deletion",
+            "original": "המבוסס",
+            "replacement": "הבוסס"
+          },
+          {
+            "token_position": 12,
+            "operation": "character_transposition",
+            "original": "מונה",
+            "replacement": "מנוה"
+          },
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "אטומיות",
+            "replacement": "בעצם אטומיות"
+          },
+          {
+            "token_position": 31,
+            "operation": "character_transposition",
+            "original": "גישה",
+            "replacement": "גשיה"
+          }
+        ]
+      }
+    ]
+  }
+}

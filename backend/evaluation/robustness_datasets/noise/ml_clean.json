@@ -1,0 +1,240 @@
+{
+  "dataset_name": "machine_learning_topic_grouping_v1_noise_clean_seed_42",
+  "dataset_type": "synthetic_explanation_noise",
+  "subject": "Machine Learning",
+  "chunk_count": 3,
+  "total_concepts": 9,
+  "explained_concepts": [
+    {
+      "concept": "למידה מונחית",
+      "explanation": "בלמידה מונחית המודל לומד מתוך דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+      "timestamp": "00:01:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לינארית",
+      "explanation": "רגרסיה לינארית מתאימה פונקציה לינארית לנתונים כדי לחזות ערך מספרי רציף.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לוגיסטית",
+      "explanation": "רגרסיה לוגיסטית משתמשת בפונקציה לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+      "timestamp": "00:03:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "התאמת יתר",
+      "explanation": "התאמת יתר מתרחשת כאשר המודל מתאים את עצמו לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגולריזציה",
+      "explanation": "רגולריזציה מוסיפה אילוצים או איבר ענישה לפונקציית המטרה כדי להפחית התאמת יתר.",
+      "timestamp": "00:07:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אימות צולב",
+      "explanation": "אימות צולב מחלק את הנתונים למספר קבוצות ומשתמש בחלוקות שונות לאימון ולהערכה של יכולת ההכללה.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "למידה לא מונחית",
+      "explanation": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתונים ללא תוויות יעד ידועות.",
+      "timestamp": "00:11:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אלגוריתם K-means",
+      "explanation": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך למרכזים ועדכון איטרטיבי של מרכזי הקבוצות.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "ניתוח רכיבים ראשיים PCA",
+      "explanation": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונים אורתוגונליים המשמרים שונות מרבית.",
+      "timestamp": "00:13:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "למידה מונחית ומודלים לחיזוי",
+      "concept_ids": [
+        "C001",
+        "C002",
+        "C003"
+      ]
+    },
+    {
+      "title": "יכולת הכללה והערכת מודלים",
+      "concept_ids": [
+        "C004",
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "title": "למידה לא מונחית",
+      "concept_ids": [
+        "C007",
+        "C008",
+        "C009"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "explanation_noise",
+    "source_dataset": "machine_learning_topic_grouping_v1",
+    "noise_level": "clean",
+    "seed": 42,
+    "target_noise_rate": 0.0,
+    "original_word_count": 118,
+    "requested_operations": 0,
+    "applied_operations": 0,
+    "modified_explanations": 0,
+    "realised_noise_rate": 0.0,
+    "concept_changes": [
+      {
+        "concept": "למידה מונחית",
+        "timestamp": "00:01:00",
+        "classification_key": "explained_concepts",
+        "original_text": "בלמידה מונחית המודל לומד מתוך דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+        "perturbed_text": "בלמידה מונחית המודל לומד מתוך דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 13,
+        "eligible_word_count": 9,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "רגרסיה לינארית",
+        "timestamp": "00:02:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגרסיה לינארית מתאימה פונקציה לינארית לנתונים כדי לחזות ערך מספרי רציף.",
+        "perturbed_text": "רגרסיה לינארית מתאימה פונקציה לינארית לנתונים כדי לחזות ערך מספרי רציף.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 11,
+        "eligible_word_count": 9,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "רגרסיה לוגיסטית",
+        "timestamp": "00:03:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגרסיה לוגיסטית משתמשת בפונקציה לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+        "perturbed_text": "רגרסיה לוגיסטית משתמשת בפונקציה לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 10,
+        "eligible_word_count": 9,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "התאמת יתר",
+        "timestamp": "00:06:00",
+        "classification_key": "explained_concepts",
+        "original_text": "התאמת יתר מתרחשת כאשר המודל מתאים את עצמו לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+        "perturbed_text": "התאמת יתר מתרחשת כאשר המודל מתאים את עצמו לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 16,
+        "eligible_word_count": 14,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "רגולריזציה",
+        "timestamp": "00:07:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגולריזציה מוסיפה אילוצים או איבר ענישה לפונקציית המטרה כדי להפחית התאמת יתר.",
+        "perturbed_text": "רגולריזציה מוסיפה אילוצים או איבר ענישה לפונקציית המטרה כדי להפחית התאמת יתר.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 12,
+        "eligible_word_count": 9,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "אימות צולב",
+        "timestamp": "00:08:00",
+        "classification_key": "explained_concepts",
+        "original_text": "אימות צולב מחלק את הנתונים למספר קבוצות ומשתמש בחלוקות שונות לאימון ולהערכה של יכולת ההכללה.",
+        "perturbed_text": "אימות צולב מחלק את הנתונים למספר קבוצות ומשתמש בחלוקות שונות לאימון ולהערכה של יכולת ההכללה.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "למידה לא מונחית",
+        "timestamp": "00:11:00",
+        "classification_key": "explained_concepts",
+        "original_text": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתונים ללא תוויות יעד ידועות.",
+        "perturbed_text": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתונים ללא תוויות יעד ידועות.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 12,
+        "eligible_word_count": 9,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "אלגוריתם K-means",
+        "timestamp": "00:12:00",
+        "classification_key": "explained_concepts",
+        "original_text": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך למרכזים ועדכון איטרטיבי של מרכזי הקבוצות.",
+        "perturbed_text": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך למרכזים ועדכון איטרטיבי של מרכזי הקבוצות.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 14,
+        "eligible_word_count": 11,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      },
+      {
+        "concept": "ניתוח רכיבים ראשיים PCA",
+        "timestamp": "00:13:00",
+        "classification_key": "explained_concepts",
+        "original_text": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונים אורתוגונליים המשמרים שונות מרבית.",
+        "perturbed_text": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונים אורתוגונליים המשמרים שונות מרבית.",
+        "noise_level": "clean",
+        "target_noise_rate": 0.0,
+        "original_word_count": 15,
+        "eligible_word_count": 12,
+        "requested_operations": 0,
+        "applied_operations": 0,
+        "realised_noise_rate": 0.0,
+        "changes": []
+      }
+    ]
+  }
+}

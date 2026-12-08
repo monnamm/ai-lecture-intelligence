@@ -1,0 +1,164 @@
+{
+  "experiment_type": "semantic_ambiguity_robustness",
+  "dataset_count": 3,
+  "total_concepts": 30,
+  "total_reference_partitions": 6,
+  "total_possible_pairs": 135,
+  "total_changed_pair_relationships": 18,
+  "planned_configurations": [
+    "v1_baseline",
+    "v3_timestamp_hidden"
+  ],
+  "reference_review_status": "pending_qualitative_review",
+  "datasets": [
+    {
+      "dataset_key": "artificial_intelligence",
+      "dataset_name": "ai_semantic_ambiguity_v1",
+      "subject": "Artificial Intelligence",
+      "dataset_path": "evaluation/ambiguity_datasets/artificial_intelligence.json",
+      "dataset_sha256": "8ac94b20cda90a18032281acba95ca326597d0d8c74fe3a7647385c83cf51ceb",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "reference_count": 2,
+        "possible_pairs": 45,
+        "primary_positive_pairs": 12,
+        "alternative_positive_pairs": 12,
+        "changed_pair_relationships": 6,
+        "removed_pairs": [
+          [
+            "C001",
+            "C008"
+          ],
+          [
+            "C004",
+            "C008"
+          ],
+          [
+            "C007",
+            "C008"
+          ]
+        ],
+        "added_pairs": [
+          [
+            "C002",
+            "C008"
+          ],
+          [
+            "C005",
+            "C008"
+          ],
+          [
+            "C008",
+            "C009"
+          ]
+        ],
+        "ambiguous_concept": "חקירה וניצול",
+        "alternative_strict_f1": 0.75,
+        "alternative_best_f1": 1.0
+      }
+    },
+    {
+      "dataset_key": "cognitive_psychology",
+      "dataset_name": "cognitive_psychology_ambiguity_v1",
+      "subject": "Cognitive Psychology",
+      "dataset_path": "evaluation/ambiguity_datasets/cognitive_psychology.json",
+      "dataset_sha256": "8c23bff02d09ed8664b5120b04035ce9e436602e431865eb7f626299c16bf99c",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "reference_count": 2,
+        "possible_pairs": 45,
+        "primary_positive_pairs": 12,
+        "alternative_positive_pairs": 12,
+        "changed_pair_relationships": 6,
+        "removed_pairs": [
+          [
+            "C001",
+            "C008"
+          ],
+          [
+            "C004",
+            "C008"
+          ],
+          [
+            "C007",
+            "C008"
+          ]
+        ],
+        "added_pairs": [
+          [
+            "C002",
+            "C008"
+          ],
+          [
+            "C005",
+            "C008"
+          ],
+          [
+            "C008",
+            "C009"
+          ]
+        ],
+        "ambiguous_concept": "זיכרון עבודה",
+        "alternative_strict_f1": 0.75,
+        "alternative_best_f1": 1.0
+      }
+    },
+    {
+      "dataset_key": "computational_biology",
+      "dataset_name": "computational_biology_ambiguity_v1",
+      "subject": "Computational Biology",
+      "dataset_path": "evaluation/ambiguity_datasets/computational_biology.json",
+      "dataset_sha256": "34566530c37f05c8a7b3c219402d0afd65f1aeb842e7591577d01238221c86d9",
+      "validation": {
+        "valid": true,
+        "concept_count": 10,
+        "reference_count": 2,
+        "possible_pairs": 45,
+        "primary_positive_pairs": 12,
+        "alternative_positive_pairs": 12,
+        "changed_pair_relationships": 6,
+        "removed_pairs": [
+          [
+            "C001",
+            "C008"
+          ],
+          [
+            "C004",
+            "C008"
+          ],
+          [
+            "C007",
+            "C008"
+          ]
+        ],
+        "added_pairs": [
+          [
+            "C002",
+            "C008"
+          ],
+          [
+            "C005",
+            "C008"
+          ],
+          [
+            "C008",
+            "C009"
+          ]
+        ],
+        "ambiguous_concept": "ניתוח רכיבים עיקריים",
+        "alternative_strict_f1": 0.75,
+        "alternative_best_f1": 1.0
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic academic benchmarks.",
+    "References are not independently expert-reviewed.",
+    "Each dataset contains one deliberately ambiguous concept.",
+    "Approved alternatives are not necessarily exhaustive.",
+    "All three datasets use the same structural ambiguity pattern."
+  ],
+  "production_configuration_selected": false
+}

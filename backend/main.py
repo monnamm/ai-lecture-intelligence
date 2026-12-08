@@ -1,9 +1,30 @@
 
 from fastapi import FastAPI, HTTPException, UploadFile, File
+from transcript_formatter import format_transcript_for_ai
+from lecture_summariser import (
+    summarise_lecture,
+    AIServiceUnavailableError,
+)
 import re
 import json
 from pathlib import Path
 from uuid import UUID, uuid4
+
+
+import logging
+
+from lecture_pipeline import process_lecture
+
+from lecture_processing_limits import (
+    validate_lecture_processing_limits,
+    CHUNK_MINUTES,
+)
+
+from lecture_api_errors import (
+    translate_study_guide_error,
+)
+
+logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title="AI Lecture Intelligence API",
@@ -201,4 +222,119 @@ async def upload_transcript(file: UploadFile = File(...)):
         "segment_count": len(segments),
         "first_segment": segments[0],
         "last_segment": segments[-1]
+    }
+
+
+@app.post("/transcripts/{transcript_id}/summarise")
+def summarise_transcript(transcript_id: str):
+    transcript_record = get_transcript(transcript_id)
+
+    try:
+        formatted_transcript = format_transcript_for_ai(
+            transcript_record
+        )
+    except ValueError as error:
+        raise HTTPException(
+            status_code=422,
+            detail=str(error)
+        ) from error
+
+    try:
+        summary = summarise_lecture(formatted_transcript)
+
+    except AIServiceUnavailableError as error:
+        raise HTTPException(
+            status_code=503,
+            detail="AI service temporarily unavailable. Please try again later.",
+            headers={"Retry-After": "60"},
+        ) from error
+
+    except Exception as error:
+        print(
+            f"AI summarisation error: {type(error).__name__}: {error}",
+            flush=True
+        )
+
+        raise HTTPException(
+            status_code=502,
+            detail="AI summarisation failed"
+        ) from error
+
+    return {
+        "transcript_id": transcript_record["id"],
+        "lecture_title": transcript_record["lecture_title"],
+        "summary": summary
+    }
+
+
+@app.post("/transcripts/{transcript_id}/study-guide")
+def generate_study_guide(transcript_id: str):
+    """
+    Generate a structured academic study guide
+    from a previously stored lecture transcript.
+    """
+
+    # Preserve existing UUID validation and
+    # transcript-not-found behaviour.
+
+    transcript_record = get_transcript(
+        transcript_id
+    )
+
+    # Validate the transcript before invoking
+    # any external AI processing.
+
+    try:
+        processing_limits = (
+            validate_lecture_processing_limits(
+                transcript_record
+            )
+        )
+
+    except Exception as error:
+
+        http_error = translate_study_guide_error(
+            error
+        )
+
+        if http_error.status_code >= 500:
+            logger.error(
+                "Study-guide preflight failed: %s",
+                type(error).__name__,
+            )
+
+        raise http_error from error
+
+    # Execute the complete production pipeline.
+
+    try:
+        study_guide = process_lecture(
+            transcript_record["segments"],
+            chunk_minutes=CHUNK_MINUTES,
+        )
+
+    except Exception as error:
+
+        http_error = translate_study_guide_error(
+            error
+        )
+
+        logger.warning(
+            "Study-guide processing failed: "
+            "status=%s, error_type=%s, stage=%s",
+            http_error.status_code,
+            type(error).__name__,
+            getattr(error, "stage", "unknown"),
+        )
+
+        raise http_error from error
+
+    return {
+        "transcript_id": transcript_record["id"],
+        "lecture_title": (
+            transcript_record["lecture_title"]
+        ),
+        "language": transcript_record["language"],
+        "processing_limits": processing_limits,
+        "study_guide": study_guide,
     }

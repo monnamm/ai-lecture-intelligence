@@ -1,0 +1,380 @@
+{
+  "dataset_name": "psychology_topic_grouping_v1_noise_light_seed_42",
+  "dataset_type": "synthetic_explanation_noise",
+  "subject": "Psychology",
+  "chunk_count": 4,
+  "total_concepts": 10,
+  "explained_concepts": [
+    {
+      "concept": "זיכרון עבודה",
+      "explanation": "זיכרון זיכרון עבודה הוא מערכת קונגיטיבית בעלת קיבולת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע לצורך ביצוע משימות.",
+      "timestamp": "00:01:12",
+      "classification": "explained"
+    },
+    {
+      "concept": "התניה קלאסית",
+      "explanation": "התניה קלאסית היא תהלך למידה שבו גירוי שהיה ניטרלי רוכש יכולת לעורר תגובה בעקבת יצירת קשר עם גירוי אחר.",
+      "timestamp": "00:02:48",
+      "classification": "explained"
+    },
+    {
+      "concept": "קשב סלקטיבי",
+      "explanation": "קשב סקטיבי מאפשר למערכת הקוגניטיבית להתמקד במידע רלוונטי תוך סינון גירויים שאינם רלוונטיים למשימה.",
+      "timestamp": "00:04:15",
+      "classification": "explained"
+    },
+    {
+      "concept": "קונפורמיות",
+      "explanation": "קונפורמיות היא שינוי בהתנהגות או בעדות של אדם בעקבות לחץ חברתי ממשי או נתפס מצד אממ הקבוצה.",
+      "timestamp": "00:05:37",
+      "classification": "explained"
+    },
+    {
+      "concept": "התניה אופרנטית",
+      "explanation": "התניה אופרנטית היא תהליך למידה שבו ההסתברות להופעת התנהגות משתנה משתנה בהתאם לתצאות המתרחשות בעקבות אותה התנהגות.",
+      "timestamp": "00:07:23",
+      "classification": "explained"
+    },
+    {
+      "concept": "חיזוק חיובי",
+      "explanation": "חיזוק חיובי הוא הוספת גירוי בעקבות התנהגות באופן באופן שמגדיל את ההסתברות להופעת אותה התנהגות התנהגות בעתיד.",
+      "timestamp": "00:08:51",
+      "classification": "explained"
+    },
+    {
+      "concept": "זיכרון לטווח ארוך",
+      "explanation": "זיכרון לטווח ארוך מאפשר מאפשר אסון מידע, ידע וחוויות לאורך פרקי זמן ממושכים, בניגוד להחזקה הזמנית של מידע בזיכרון עבודה.",
+      "timestamp": "00:11:06",
+      "classification": "explained"
+    },
+    {
+      "concept": "השפעה חברתית נורמטיבית",
+      "explanation": "השפעה חברתית חברתית נורמטיבית מתרחשת כאשר אדם מתאים את התנהגותו התנהגותו לציפיות הקבוצה מתוך רצון להשתייך ולהימנע מדחייה חברתית.",
+      "timestamp": "00:13:42",
+      "classification": "explained"
+    },
+    {
+      "concept": "עומס קוגניטיבי",
+      "explanation": "עומס קוגניטיבי מתייחס לדרישות המוטלות על משאבי זיכרון העבודה בעת עיבוד מידע מידע וביצוע משימות.",
+      "timestamp": "00:15:18",
+      "classification": "explained"
+    },
+    {
+      "concept": "דיסוננס קוגניטיבי",
+      "explanation": "זאת אומרת דיסוננס קוגניטיבי הוא מצב של אי נוחות פסיכולוגית הנובע מחוסר עקביות בין אמונות, עמדות או התנהגויות, ועשוי להוביל לשיני עמדות.",
+      "timestamp": "00:18:34",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "תהליכים קוגניטיביים וזיכרון",
+      "concept_ids": [
+        "C001",
+        "C003",
+        "C007",
+        "C009"
+      ]
+    },
+    {
+      "title": "למידה התנהגותית והתניה",
+      "concept_ids": [
+        "C002",
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "title": "פסיכולוגיה חברתית ועמדות",
+      "concept_ids": [
+        "C004",
+        "C008",
+        "C010"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "explanation_noise",
+    "source_dataset": "psychology_topic_grouping_v1",
+    "noise_level": "light",
+    "seed": 42,
+    "target_noise_rate": 0.1,
+    "original_word_count": 168,
+    "requested_operations": 18,
+    "applied_operations": 18,
+    "modified_explanations": 10,
+    "realised_noise_rate": 0.10714285714285714,
+    "concept_changes": [
+      {
+        "concept": "זיכרון עבודה",
+        "timestamp": "00:01:12",
+        "classification_key": "explained_concepts",
+        "original_text": "זיכרון עבודה הוא מערכת קוגניטיבית בעלת קיבולת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע לצורך ביצוע משימות.",
+        "perturbed_text": "זיכרון זיכרון עבודה הוא מערכת קונגיטיבית בעלת קיבולת מוגבלת המאפשרת החזקה זמנית ועיבוד פעיל של מידע לצורך ביצוע משימות.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 18,
+        "eligible_word_count": 16,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.1111111111111111,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "word_repetition",
+            "original": "זיכרון",
+            "replacement": "זיכרון זיכרון"
+          },
+          {
+            "token_position": 8,
+            "operation": "character_transposition",
+            "original": "קוגניטיבית",
+            "replacement": "קונגיטיבית"
+          }
+        ]
+      },
+      {
+        "concept": "התניה קלאסית",
+        "timestamp": "00:02:48",
+        "classification_key": "explained_concepts",
+        "original_text": "התניה קלאסית היא תהליך למידה שבו גירוי שהיה ניטרלי רוכש יכולת לעורר תגובה בעקבות יצירת קשר עם גירוי אחר.",
+        "perturbed_text": "התניה קלאסית היא תהלך למידה שבו גירוי שהיה ניטרלי רוכש יכולת לעורר תגובה בעקבת יצירת קשר עם גירוי אחר.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 19,
+        "eligible_word_count": 14,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.10526315789473684,
+        "changes": [
+          {
+            "token_position": 6,
+            "operation": "character_deletion",
+            "original": "תהליך",
+            "replacement": "תהלך"
+          },
+          {
+            "token_position": 26,
+            "operation": "character_deletion",
+            "original": "בעקבות",
+            "replacement": "בעקבת"
+          }
+        ]
+      },
+      {
+        "concept": "קשב סלקטיבי",
+        "timestamp": "00:04:15",
+        "classification_key": "explained_concepts",
+        "original_text": "קשב סלקטיבי מאפשר למערכת הקוגניטיבית להתמקד במידע רלוונטי תוך סינון גירויים שאינם רלוונטיים למשימה.",
+        "perturbed_text": "קשב סקטיבי מאפשר למערכת הקוגניטיבית להתמקד במידע רלוונטי תוך סינון גירויים שאינם רלוונטיים למשימה.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 14,
+        "eligible_word_count": 12,
+        "requested_operations": 1,
+        "applied_operations": 1,
+        "realised_noise_rate": 0.07142857142857142,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "character_deletion",
+            "original": "סלקטיבי",
+            "replacement": "סקטיבי"
+          }
+        ]
+      },
+      {
+        "concept": "קונפורמיות",
+        "timestamp": "00:05:37",
+        "classification_key": "explained_concepts",
+        "original_text": "קונפורמיות היא שינוי בהתנהגות או בעמדות של אדם בעקבות לחץ חברתי ממשי או נתפס מצד הקבוצה.",
+        "perturbed_text": "קונפורמיות היא שינוי בהתנהגות או בעדות של אדם בעקבות לחץ חברתי ממשי או נתפס מצד אממ הקבוצה.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 16,
+        "eligible_word_count": 9,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.125,
+        "changes": [
+          {
+            "token_position": 10,
+            "operation": "character_deletion",
+            "original": "בעמדות",
+            "replacement": "בעדות"
+          },
+          {
+            "token_position": 30,
+            "operation": "filler_insertion",
+            "original": "הקבוצה",
+            "replacement": "אממ הקבוצה"
+          }
+        ]
+      },
+      {
+        "concept": "התניה אופרנטית",
+        "timestamp": "00:07:23",
+        "classification_key": "explained_concepts",
+        "original_text": "התניה אופרנטית היא תהליך למידה שבו ההסתברות להופעת התנהגות משתנה בהתאם לתוצאות המתרחשות בעקבות אותה התנהגות.",
+        "perturbed_text": "התניה אופרנטית היא תהליך למידה שבו ההסתברות להופעת התנהגות משתנה משתנה בהתאם לתצאות המתרחשות בעקבות אותה התנהגות.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 16,
+        "eligible_word_count": 14,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.125,
+        "changes": [
+          {
+            "token_position": 18,
+            "operation": "word_repetition",
+            "original": "משתנה",
+            "replacement": "משתנה משתנה"
+          },
+          {
+            "token_position": 22,
+            "operation": "character_deletion",
+            "original": "לתוצאות",
+            "replacement": "לתצאות"
+          }
+        ]
+      },
+      {
+        "concept": "חיזוק חיובי",
+        "timestamp": "00:08:51",
+        "classification_key": "explained_concepts",
+        "original_text": "חיזוק חיובי הוא הוספת גירוי בעקבות התנהגות באופן שמגדיל את ההסתברות להופעת אותה התנהגות בעתיד.",
+        "perturbed_text": "חיזוק חיובי הוא הוספת גירוי בעקבות התנהגות באופן באופן שמגדיל את ההסתברות להופעת אותה התנהגות התנהגות בעתיד.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.13333333333333333,
+        "changes": [
+          {
+            "token_position": 14,
+            "operation": "word_repetition",
+            "original": "באופן",
+            "replacement": "באופן באופן"
+          },
+          {
+            "token_position": 26,
+            "operation": "word_repetition",
+            "original": "התנהגות",
+            "replacement": "התנהגות התנהגות"
+          }
+        ]
+      },
+      {
+        "concept": "זיכרון לטווח ארוך",
+        "timestamp": "00:11:06",
+        "classification_key": "explained_concepts",
+        "original_text": "זיכרון לטווח ארוך מאפשר אחסון מידע, ידע וחוויות לאורך פרקי זמן ממושכים, בניגוד להחזקה הזמנית של מידע בזיכרון עבודה.",
+        "perturbed_text": "זיכרון לטווח ארוך מאפשר מאפשר אסון מידע, ידע וחוויות לאורך פרקי זמן ממושכים, בניגוד להחזקה הזמנית של מידע בזיכרון עבודה.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 19,
+        "eligible_word_count": 16,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.10526315789473684,
+        "changes": [
+          {
+            "token_position": 6,
+            "operation": "word_repetition",
+            "original": "מאפשר",
+            "replacement": "מאפשר מאפשר"
+          },
+          {
+            "token_position": 8,
+            "operation": "character_deletion",
+            "original": "אחסון",
+            "replacement": "אסון"
+          }
+        ]
+      },
+      {
+        "concept": "השפעה חברתית נורמטיבית",
+        "timestamp": "00:13:42",
+        "classification_key": "explained_concepts",
+        "original_text": "השפעה חברתית נורמטיבית מתרחשת כאשר אדם מתאים את התנהגותו לציפיות הקבוצה מתוך רצון להשתייך ולהימנע מדחייה חברתית.",
+        "perturbed_text": "השפעה חברתית חברתית נורמטיבית מתרחשת כאשר אדם מתאים את התנהגותו התנהגותו לציפיות הקבוצה מתוך רצון להשתייך ולהימנע מדחייה חברתית.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 17,
+        "eligible_word_count": 15,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.11764705882352941,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "word_repetition",
+            "original": "חברתית",
+            "replacement": "חברתית חברתית"
+          },
+          {
+            "token_position": 16,
+            "operation": "word_repetition",
+            "original": "התנהגותו",
+            "replacement": "התנהגותו התנהגותו"
+          }
+        ]
+      },
+      {
+        "concept": "עומס קוגניטיבי",
+        "timestamp": "00:15:18",
+        "classification_key": "explained_concepts",
+        "original_text": "עומס קוגניטיבי מתייחס לדרישות המוטלות על משאבי זיכרון העבודה בעת עיבוד מידע וביצוע משימות.",
+        "perturbed_text": "עומס קוגניטיבי מתייחס לדרישות המוטלות על משאבי זיכרון העבודה בעת עיבוד מידע מידע וביצוע משימות.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 14,
+        "eligible_word_count": 12,
+        "requested_operations": 1,
+        "applied_operations": 1,
+        "realised_noise_rate": 0.07142857142857142,
+        "changes": [
+          {
+            "token_position": 22,
+            "operation": "word_repetition",
+            "original": "מידע",
+            "replacement": "מידע מידע"
+          }
+        ]
+      },
+      {
+        "concept": "דיסוננס קוגניטיבי",
+        "timestamp": "00:18:34",
+        "classification_key": "explained_concepts",
+        "original_text": "דיסוננס קוגניטיבי הוא מצב של אי נוחות פסיכולוגית הנובע מחוסר עקביות בין אמונות, עמדות או התנהגויות, ועשוי להוביל לשינוי עמדות.",
+        "perturbed_text": "זאת אומרת דיסוננס קוגניטיבי הוא מצב של אי נוחות פסיכולוגית הנובע מחוסר עקביות בין אמונות, עמדות או התנהגויות, ועשוי להוביל לשיני עמדות.",
+        "noise_level": "light",
+        "target_noise_rate": 0.1,
+        "original_word_count": 20,
+        "eligible_word_count": 14,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.1,
+        "changes": [
+          {
+            "token_position": 0,
+            "operation": "filler_insertion",
+            "original": "דיסוננס",
+            "replacement": "זאת אומרת דיסוננס"
+          },
+          {
+            "token_position": 38,
+            "operation": "character_deletion",
+            "original": "לשינוי",
+            "replacement": "לשיני"
+          }
+        ]
+      }
+    ]
+  }
+}

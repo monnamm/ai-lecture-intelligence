@@ -1,0 +1,387 @@
+{
+  "dataset_name": "machine_learning_topic_grouping_v1_noise_moderate_seed_2026",
+  "dataset_type": "synthetic_explanation_noise",
+  "subject": "Machine Learning",
+  "chunk_count": 3,
+  "total_concepts": 9,
+  "explained_concepts": [
+    {
+      "concept": "למידה מונחית",
+      "explanation": "בלמידה מוחית המודל לומד זאת אומרת מתוך זאת אומרת דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+      "timestamp": "00:01:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לינארית",
+      "explanation": "רגרסיה לינארית מתאימה פונקצה לינארית לנתונים כדי לחזות ערך מפרי רציף.",
+      "timestamp": "00:02:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגרסיה לוגיסטית",
+      "explanation": "רגרסיה אה לוגיסטית משתמשת בפונקציה בעצם לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+      "timestamp": "00:03:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "התאמת יתר",
+      "explanation": "התאמת יתר מתרחשת כאשר המודל המודל מתאים מתאים את עצמו זאת אומרת לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+      "timestamp": "00:06:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "רגולריזציה",
+      "explanation": "רגולריזציה מוספה אילוצים או איבר ענישה לפונקציית לפונקציית המטרה כדי להפחית התאמת יתר.",
+      "timestamp": "00:07:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אימות צולב",
+      "explanation": "אימות צולב מחלק מחלק את הנתונים למספר קבוצות ומשתמש בחלקות שונות לאימון ולהערכה ולהערכה של יכולת ההכללה.",
+      "timestamp": "00:08:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "למידה לא מונחית",
+      "explanation": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתוים ללא אה תוויות יעד ידועות.",
+      "timestamp": "00:11:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "אלגוריתם K-means",
+      "explanation": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך זאת אומרת למרכזים ועדכון ועדכון זאת אומרת איטרטיבי של מרכזי הקבוצות.",
+      "timestamp": "00:12:00",
+      "classification": "explained"
+    },
+    {
+      "concept": "ניתוח רכיבים ראשיים PCA",
+      "explanation": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונם אורותגונליים המשמרים שונת מרבית.",
+      "timestamp": "00:13:00",
+      "classification": "explained"
+    }
+  ],
+  "mentioned_concepts": [],
+  "uncertain_concepts": [],
+  "reference_sections": [
+    {
+      "title": "למידה מונחית ומודלים לחיזוי",
+      "concept_ids": [
+        "C001",
+        "C002",
+        "C003"
+      ]
+    },
+    {
+      "title": "יכולת הכללה והערכת מודלים",
+      "concept_ids": [
+        "C004",
+        "C005",
+        "C006"
+      ]
+    },
+    {
+      "title": "למידה לא מונחית",
+      "concept_ids": [
+        "C007",
+        "C008",
+        "C009"
+      ]
+    }
+  ],
+  "perturbation": {
+    "type": "explanation_noise",
+    "source_dataset": "machine_learning_topic_grouping_v1",
+    "noise_level": "moderate",
+    "seed": 2026,
+    "target_noise_rate": 0.2,
+    "original_word_count": 118,
+    "requested_operations": 23,
+    "applied_operations": 23,
+    "modified_explanations": 9,
+    "realised_noise_rate": 0.19491525423728814,
+    "concept_changes": [
+      {
+        "concept": "למידה מונחית",
+        "timestamp": "00:01:00",
+        "classification_key": "explained_concepts",
+        "original_text": "בלמידה מונחית המודל לומד מתוך דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+        "perturbed_text": "בלמידה מוחית המודל לומד זאת אומרת מתוך זאת אומרת דוגמאות הכוללות קלט ותווית או ערך יעד ידוע.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 13,
+        "eligible_word_count": 9,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.23076923076923078,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "character_deletion",
+            "original": "מונחית",
+            "replacement": "מוחית"
+          },
+          {
+            "token_position": 8,
+            "operation": "filler_insertion",
+            "original": "מתוך",
+            "replacement": "זאת אומרת מתוך"
+          },
+          {
+            "token_position": 10,
+            "operation": "filler_insertion",
+            "original": "דוגמאות",
+            "replacement": "זאת אומרת דוגמאות"
+          }
+        ]
+      },
+      {
+        "concept": "רגרסיה לינארית",
+        "timestamp": "00:02:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגרסיה לינארית מתאימה פונקציה לינארית לנתונים כדי לחזות ערך מספרי רציף.",
+        "perturbed_text": "רגרסיה לינארית מתאימה פונקצה לינארית לנתונים כדי לחזות ערך מפרי רציף.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 11,
+        "eligible_word_count": 9,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.18181818181818182,
+        "changes": [
+          {
+            "token_position": 6,
+            "operation": "character_deletion",
+            "original": "פונקציה",
+            "replacement": "פונקצה"
+          },
+          {
+            "token_position": 18,
+            "operation": "character_deletion",
+            "original": "מספרי",
+            "replacement": "מפרי"
+          }
+        ]
+      },
+      {
+        "concept": "רגרסיה לוגיסטית",
+        "timestamp": "00:03:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגרסיה לוגיסטית משתמשת בפונקציה לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+        "perturbed_text": "רגרסיה אה לוגיסטית משתמשת בפונקציה בעצם לוגיסטית כדי להעריך הסתברות להשתייכות למחלקה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 10,
+        "eligible_word_count": 9,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "filler_insertion",
+            "original": "לוגיסטית",
+            "replacement": "אה לוגיסטית"
+          },
+          {
+            "token_position": 8,
+            "operation": "filler_insertion",
+            "original": "לוגיסטית",
+            "replacement": "בעצם לוגיסטית"
+          }
+        ]
+      },
+      {
+        "concept": "התאמת יתר",
+        "timestamp": "00:06:00",
+        "classification_key": "explained_concepts",
+        "original_text": "התאמת יתר מתרחשת כאשר המודל מתאים את עצמו לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+        "perturbed_text": "התאמת יתר מתרחשת כאשר המודל המודל מתאים מתאים את עצמו זאת אומרת לנתוני האימון בצורה שפוגעת ביכולת ההכללה לנתונים חדשים.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 16,
+        "eligible_word_count": 14,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.1875,
+        "changes": [
+          {
+            "token_position": 8,
+            "operation": "word_repetition",
+            "original": "המודל",
+            "replacement": "המודל המודל"
+          },
+          {
+            "token_position": 10,
+            "operation": "word_repetition",
+            "original": "מתאים",
+            "replacement": "מתאים מתאים"
+          },
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "לנתוני",
+            "replacement": "זאת אומרת לנתוני"
+          }
+        ]
+      },
+      {
+        "concept": "רגולריזציה",
+        "timestamp": "00:07:00",
+        "classification_key": "explained_concepts",
+        "original_text": "רגולריזציה מוסיפה אילוצים או איבר ענישה לפונקציית המטרה כדי להפחית התאמת יתר.",
+        "perturbed_text": "רגולריזציה מוספה אילוצים או איבר ענישה לפונקציית לפונקציית המטרה כדי להפחית התאמת יתר.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 12,
+        "eligible_word_count": 9,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.16666666666666666,
+        "changes": [
+          {
+            "token_position": 2,
+            "operation": "character_deletion",
+            "original": "מוסיפה",
+            "replacement": "מוספה"
+          },
+          {
+            "token_position": 12,
+            "operation": "word_repetition",
+            "original": "לפונקציית",
+            "replacement": "לפונקציית לפונקציית"
+          }
+        ]
+      },
+      {
+        "concept": "אימות צולב",
+        "timestamp": "00:08:00",
+        "classification_key": "explained_concepts",
+        "original_text": "אימות צולב מחלק את הנתונים למספר קבוצות ומשתמש בחלוקות שונות לאימון ולהערכה של יכולת ההכללה.",
+        "perturbed_text": "אימות צולב מחלק מחלק את הנתונים למספר קבוצות ומשתמש בחלקות שונות לאימון ולהערכה ולהערכה של יכולת ההכללה.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 15,
+        "eligible_word_count": 13,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 4,
+            "operation": "word_repetition",
+            "original": "מחלק",
+            "replacement": "מחלק מחלק"
+          },
+          {
+            "token_position": 16,
+            "operation": "character_deletion",
+            "original": "בחלוקות",
+            "replacement": "בחלקות"
+          },
+          {
+            "token_position": 22,
+            "operation": "word_repetition",
+            "original": "ולהערכה",
+            "replacement": "ולהערכה ולהערכה"
+          }
+        ]
+      },
+      {
+        "concept": "למידה לא מונחית",
+        "timestamp": "00:11:00",
+        "classification_key": "explained_concepts",
+        "original_text": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתונים ללא תוויות יעד ידועות.",
+        "perturbed_text": "בלמידה לא מונחית המודל מחפש מבנים ודפוסים בנתוים ללא אה תוויות יעד ידועות.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 12,
+        "eligible_word_count": 9,
+        "requested_operations": 2,
+        "applied_operations": 2,
+        "realised_noise_rate": 0.16666666666666666,
+        "changes": [
+          {
+            "token_position": 14,
+            "operation": "character_deletion",
+            "original": "בנתונים",
+            "replacement": "בנתוים"
+          },
+          {
+            "token_position": 18,
+            "operation": "filler_insertion",
+            "original": "תוויות",
+            "replacement": "אה תוויות"
+          }
+        ]
+      },
+      {
+        "concept": "אלגוריתם K-means",
+        "timestamp": "00:12:00",
+        "classification_key": "explained_concepts",
+        "original_text": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך למרכזים ועדכון איטרטיבי של מרכזי הקבוצות.",
+        "perturbed_text": "אלגוריתם K-means מחלק דוגמאות לקבוצות באמצעות שיוך זאת אומרת למרכזים ועדכון ועדכון זאת אומרת איטרטיבי של מרכזי הקבוצות.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 14,
+        "eligible_word_count": 11,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.21428571428571427,
+        "changes": [
+          {
+            "token_position": 16,
+            "operation": "filler_insertion",
+            "original": "למרכזים",
+            "replacement": "זאת אומרת למרכזים"
+          },
+          {
+            "token_position": 18,
+            "operation": "word_repetition",
+            "original": "ועדכון",
+            "replacement": "ועדכון ועדכון"
+          },
+          {
+            "token_position": 20,
+            "operation": "filler_insertion",
+            "original": "איטרטיבי",
+            "replacement": "זאת אומרת איטרטיבי"
+          }
+        ]
+      },
+      {
+        "concept": "ניתוח רכיבים ראשיים PCA",
+        "timestamp": "00:13:00",
+        "classification_key": "explained_concepts",
+        "original_text": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונים אורתוגונליים המשמרים שונות מרבית.",
+        "perturbed_text": "ניתוח רכיבים ראשיים מפחית את ממד הנתונים באמצעות הטלה על כיוונם אורותגונליים המשמרים שונת מרבית.",
+        "noise_level": "moderate",
+        "target_noise_rate": 0.2,
+        "original_word_count": 15,
+        "eligible_word_count": 12,
+        "requested_operations": 3,
+        "applied_operations": 3,
+        "realised_noise_rate": 0.2,
+        "changes": [
+          {
+            "token_position": 20,
+            "operation": "character_deletion",
+            "original": "כיוונים",
+            "replacement": "כיוונם"
+          },
+          {
+            "token_position": 22,
+            "operation": "character_transposition",
+            "original": "אורתוגונליים",
+            "replacement": "אורותגונליים"
+          },
+          {
+            "token_position": 26,
+            "operation": "character_deletion",
+            "original": "שונות",
+            "replacement": "שונת"
+          }
+        ]
+      }
+    ]
+  }
+}

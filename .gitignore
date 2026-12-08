@@ -21,3 +21,11 @@ downloads/
 # Editor files
 .vscode/
 backend/data/
+
+# Private evaluation artefacts and local certificates
+/{{pkgetc}}/
+/backend/evaluation/real_lecture_eval.json
+/backend/evaluation/concept_judge_results.json
+/backend/evaluation/explanation_quality_baseline.json
+/backend/evaluation/explanation_quality_reference.json
+!backend/requirements-evaluation.txt

@@ -1,0 +1,11 @@
+# Production dependencies
+-r requirements.txt
+
+# Research, evaluation and testing dependencies
+matplotlib==3.11.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+sentence-transformers==6.3.0
+torch==2.15.0
+httpx2==2.16.0
