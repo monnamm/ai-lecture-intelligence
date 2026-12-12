@@ -1,0 +1,85 @@
+{
+  "phase": "6.9.9.3.7.11",
+  "checkpoint": "c082b4bf7c5a2c3525d92d489af51c51a461279f",
+  "date": "2026-12-12",
+  "environment": {
+    "architecture": "arm64",
+    "node": "24.23.0",
+    "npm": "11.21.3",
+    "vite": "8.4.2",
+    "browser": "chromium",
+    "playwright": "1.65.2",
+    "http_cache_disabled": true,
+    "workers": 1,
+    "retries": 0
+  },
+  "build": {
+    "javascript_chunks": 1,
+    "javascript_bytes": 723935,
+    "javascript_vite_gzip_kb": 219.91,
+    "javascript_python_gzip_kb": 216.78,
+    "css_bytes": 56246,
+    "font_assets": 59,
+    "font_assets_kb": 1072.95,
+    "total_files": 65,
+    "total_output_kb": 1868.70
+  },
+  "benchmark": {
+    "runs": 2,
+    "samples_per_scenario_per_run": 5,
+    "total_measurements": 50,
+    "scenario_passes": 10,
+    "scenario_failures": 0,
+    "reference_run": 2
+  },
+  "shared_route_metrics": {
+    "javascript_requests": 1,
+    "javascript_transfer_bytes": 217823,
+    "javascript_encoded_bytes": 217523,
+    "javascript_decoded_bytes": 723935,
+    "css_requests": 1,
+    "css_decoded_bytes": 56246
+  },
+  "scenarios": [
+    {
+      "name": "Dashboard",
+      "path": "/",
+      "dom_content_loaded_ms": 40.5,
+      "load_ms": 40.5,
+      "font_requests": 0,
+      "font_decoded_bytes": 0
+    },
+    {
+      "name": "Lectures",
+      "path": "/lectures",
+      "dom_content_loaded_ms": 39.1,
+      "load_ms": 39.2,
+      "font_requests": 0,
+      "font_decoded_bytes": 0
+    },
+    {
+      "name": "Lecture details",
+      "path": "/lectures/:id",
+      "dom_content_loaded_ms": 39.1,
+      "load_ms": 39.1,
+      "font_requests": 0,
+      "font_decoded_bytes": 0
+    },
+    {
+      "name": "Study guides - empty",
+      "path": "/study-guides",
+      "dom_content_loaded_ms": 39.8,
+      "load_ms": 39.8,
+      "font_requests": 0,
+      "font_decoded_bytes": 0
+    },
+    {
+      "name": "Study guides - populated",
+      "path": "/study-guides",
+      "dom_content_loaded_ms": 26,
+      "load_ms": 26,
+      "font_requests": 2,
+      "font_decoded_bytes": 42712
+    }
+  ]
+}

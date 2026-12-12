@@ -1,5 +1,12 @@
-import { useEffect, useState } from 'react'
-import { NavLink, Outlet } from 'react-router-dom'
+import { Suspense, useEffect, useState } from 'react'
+import {
+  NavLink,
+  Outlet,
+  useLocation,
+} from 'react-router-dom'
+
+import ErrorBoundary from '../components/ui/ErrorBoundary'
+import RouteLoadError from '../components/ui/RouteLoadError'
 import {
   GraduationCap,
   LayoutDashboard,
@@ -17,6 +24,8 @@ const navigation = [
 ]
 
 export default function AppLayout() {
+  const location = useLocation()
+
   const [health, setHealth] = useState<
     'checking' | 'connected' | 'offline'
   >('checking')
@@ -101,7 +110,25 @@ export default function AppLayout() {
         </header>
 
         <main className="page-content">
-          <Outlet />
+          <ErrorBoundary
+            key={location.pathname}
+            fallback={<RouteLoadError />}
+          >
+            <Suspense
+              fallback={
+                <section
+                  className="empty-state"
+                  role="status"
+                  aria-live="polite"
+                >
+                  <h1>Loading page...</h1>
+                  <p>Preparing your workspace.</p>
+                </section>
+              }
+            >
+              <Outlet />
+            </Suspense>
+          </ErrorBoundary>
         </main>
       </div>
     </div>

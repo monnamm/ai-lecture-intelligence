@@ -1,0 +1,70 @@
+{
+  "phase": "6.9.9.3.7.11",
+  "stage": "Route and mathematical rendering optimisation",
+  "baseline_checkpoint": "c082b4b",
+  "date": "2026-12-12",
+  "status": "intermediate verified measurement",
+  "build": {
+    "javascript_chunks": 8,
+    "largest_javascript_bytes": 425716,
+    "entry_css_bytes": 14154,
+    "mathematical_renderer_bytes": 259596,
+    "oversized_chunk_warning": false,
+    "math_lab_emitted": false
+  },
+  "verification": {
+    "lint": "passed",
+    "build": "passed",
+    "benchmark_scenarios_passed": 5,
+    "benchmark_samples": 25,
+    "targeted_functional_tests_passed": 29
+  },
+  "scenarios": [
+    {
+      "name": "Dashboard",
+      "javascript_requests": 1,
+      "javascript_decoded_bytes": 425716,
+      "javascript_transfer_bytes": 130822,
+      "css_decoded_bytes": 14154,
+      "font_requests": 0,
+      "load_ms": 30.2
+    },
+    {
+      "name": "Lectures",
+      "javascript_requests": 4,
+      "javascript_decoded_bytes": 432272,
+      "javascript_transfer_bytes": 134637,
+      "css_decoded_bytes": 14154,
+      "font_requests": 0,
+      "load_ms": 28.3
+    },
+    {
+      "name": "Lecture details",
+      "javascript_requests": 5,
+      "javascript_decoded_bytes": 446584,
+      "javascript_transfer_bytes": 139723,
+      "css_decoded_bytes": 19178,
+      "font_requests": 0,
+      "load_ms": 27.7
+    },
+    {
+      "name": "Study guides - empty",
+      "javascript_requests": 4,
+      "javascript_decoded_bytes": 442528,
+      "javascript_transfer_bytes": 137615,
+      "css_decoded_bytes": 21516,
+      "font_requests": 0,
+      "load_ms": 28.2
+    },
+    {
+      "name": "Study guides - populated",
+      "javascript_requests": 5,
+      "javascript_decoded_bytes": 702124,
+      "javascript_transfer_bytes": 214705,
+      "css_decoded_bytes": 51318,
+      "font_requests": 2,
+      "font_decoded_bytes": 42712,
+      "load_ms": 17.9
+    }
+  ]
+}

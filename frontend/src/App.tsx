@@ -1,5 +1,4 @@
-import MathLab from './pages/MathLab'
-import StudyGuides from './pages/StudyGuides'
+import { lazy } from 'react'
 
 import {
   createBrowserRouter,
@@ -9,8 +8,22 @@ import {
 
 import AppLayout from './layouts/AppLayout'
 import Dashboard from './pages/Dashboard'
-import Lectures from './pages/Lectures'
-import LectureDetails from './pages/LectureDetails'
+
+const Lectures = lazy(
+  () => import('./pages/Lectures'),
+)
+
+const LectureDetails = lazy(
+  () => import('./pages/LectureDetails'),
+)
+
+const StudyGuides = lazy(
+  () => import('./pages/StudyGuides'),
+)
+
+const MathLab = import.meta.env.DEV
+  ? lazy(() => import('./pages/MathLab'))
+  : null
 
 function PendingPage({ title }: { title: string }) {
   return (
@@ -32,7 +45,7 @@ const router = createBrowserRouter([
         element: <Dashboard />,
       },
 
-      ...(import.meta.env.DEV
+      ...(MathLab
         ? [
             {
               path: 'math-lab',

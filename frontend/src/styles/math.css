@@ -43,3 +43,17 @@
     overflow: visible;
   }
 }
+
+/* Preserve readable expressions during renderer loading. */
+.math-loading {
+  font-family: ui-monospace, monospace;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+/* Preserve mathematical content when its renderer fails. */
+.math-unavailable {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  white-space: pre-wrap;
+}

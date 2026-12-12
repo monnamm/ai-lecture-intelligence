@@ -696,3 +696,33 @@ button:disabled {
     transition: none;
   }
 }
+
+/* Route-level recovery interface */
+.route-load-error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.route-load-error-actions button {
+  padding: 10px 16px;
+  border: 1px solid currentColor;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.route-load-error-actions button:hover {
+  background: rgba(128, 128, 128, 0.12);
+}
+
+.route-load-error-actions button:focus-visible,
+.route-load-error-actions a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}

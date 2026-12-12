@@ -55,3 +55,60 @@ The initial version focuses on extracting timestamped captions from Panopto lect
 **In active development — initial transcript extraction prototype.**
 
 The long-term goal is to build a practical AI-assisted learning tool that combines browser automation, backend development and natural-language processing.
+
+## Frontend Performance and Resilience
+
+The frontend uses route-level code splitting and
+on-demand mathematical rendering to minimise unnecessary
+initial resource downloads.
+
+### Verified performance improvements
+
+| Metric | Original | Optimised |
+|---|---:|---:|
+| Initial dashboard JavaScript | 723.94 kB | 426.54 kB |
+| Dashboard JavaScript transfer | 217.82 kB | 131.07 kB |
+| Dashboard CSS | 56.25 kB | 14.61 kB |
+| Empty study-guide JavaScript | 723.94 kB | 443.56 kB |
+
+- 41.08% reduction in initial dashboard JavaScript.
+- 39.83% reduction in dashboard JavaScript transfer.
+- 74.03% reduction in dashboard CSS.
+- No mathematical resources downloaded for plain-text guides.
+- All production JavaScript chunks below 500 kB.
+- Development-only Math Lab excluded from production.
+
+### Resilience safeguards
+
+- Localised loading states and error boundaries.
+- Manual recovery from failed route downloads.
+- Original mathematical expressions preserved when rendering fails.
+- Same-route navigation preserves expanded evidence state.
+- Existing navigation and persistent storage protections retained.
+- Automated production and browser performance budgets.
+
+### Verification
+
+The performance checkpoint passed 187 automated
+acceptance tests and five observational benchmark scenarios.
+
+The final lazy-loading recovery suite passed 130 repeated
+executions with retries disabled.
+
+Browser verification was performed using Chromium
+and local Vite production preview.
+
+Production verification:
+
+```bash
+cd frontend
+npm run build
+npm run check:production
+npm run test:production
+```
+
+Detailed engineering report:
+[Phase 6.9.9.3.7.11](docs/testing/phase-6.9.9.3.7.11.md).
+
+Performance measurements:
+[Final performance results](docs/performance/optimisation-final.json).

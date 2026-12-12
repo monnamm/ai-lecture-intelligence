@@ -1,0 +1,120 @@
+{
+  "phase": "6.9.9.3.7.11",
+  "date": "2026-12-12",
+  "baseline_checkpoint": "c082b4bf7c5a2c3525d92d489af51c51a461279f",
+  "status": "local acceptance verification completed",
+  "environment": {
+    "platform": "macOS Apple Silicon",
+    "browser": "Chromium",
+    "vite": "8.4.2",
+    "cache_disabled": true,
+    "workers": 1,
+    "retries": 0
+  },
+  "original": {
+    "javascript_decoded_bytes": 723935,
+    "javascript_transfer_bytes": 217823,
+    "css_decoded_bytes": 56246,
+    "javascript_chunks": 1
+  },
+  "production_build": {
+    "javascript_chunks": 8,
+    "entry_javascript_bytes": 426544,
+    "entry_css_bytes": 14607,
+    "mathematical_renderer_bytes": 259596,
+    "total_javascript_bytes": 727472,
+    "oversized_chunks": 0,
+    "math_lab_emitted": false,
+    "source_maps_emitted": false
+  },
+  "scenarios": [
+    {
+      "name": "Dashboard",
+      "path": "/",
+      "javascript_decoded_bytes": 426544,
+      "javascript_transfer_bytes": 131065,
+      "css_decoded_bytes": 14607,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0,
+      "median_document_load_ms": 28.1
+    },
+    {
+      "name": "Lectures",
+      "path": "/lectures",
+      "javascript_decoded_bytes": 433100,
+      "javascript_transfer_bytes": 134880,
+      "css_decoded_bytes": 14607,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0,
+      "median_document_load_ms": 28.2
+    },
+    {
+      "name": "Lecture details",
+      "path": "/lectures/:id",
+      "javascript_decoded_bytes": 447413,
+      "javascript_transfer_bytes": 139983,
+      "css_decoded_bytes": 19631,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0,
+      "median_document_load_ms": 27.5
+    },
+    {
+      "name": "Empty study guides",
+      "path": "/study-guides",
+      "javascript_decoded_bytes": 443557,
+      "javascript_transfer_bytes": 137914,
+      "css_decoded_bytes": 22108,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0,
+      "median_document_load_ms": 28.2
+    },
+    {
+      "name": "Plain-text study guides",
+      "path": "/study-guides",
+      "javascript_decoded_bytes": 443557,
+      "javascript_transfer_bytes": 137914,
+      "css_decoded_bytes": 22108,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0
+    },
+    {
+      "name": "Mathematical study guides",
+      "path": "/study-guides",
+      "javascript_decoded_bytes": 703153,
+      "javascript_transfer_bytes": 215005,
+      "css_decoded_bytes": 51910,
+      "font_decoded_bytes": 42712,
+      "mathematical_assets": 4,
+      "median_document_load_ms": 17.9
+    },
+    {
+      "name": "Production fallback page",
+      "path": "/math-lab",
+      "javascript_decoded_bytes": 426544,
+      "javascript_transfer_bytes": 131065,
+      "css_decoded_bytes": 14607,
+      "font_decoded_bytes": 0,
+      "mathematical_assets": 0
+    }
+  ],
+  "verification": {
+    "frontend_unit_tests": 37,
+    "original_browser_functional_tests": 93,
+    "lazy_loading_recovery_tests": 13,
+    "browser_performance_acceptance_tests": 7,
+    "backend_acceptance_tests": 30,
+    "production_build_verifier_tests": 7,
+    "total_acceptance_tests": 187,
+    "observational_benchmarks": 5,
+    "total_including_benchmarks": 192,
+    "final_recovery_repeated_executions": 130,
+    "failed_final_executions": 0
+  },
+  "limitations": [
+    "Local Chromium and Vite preview measurements",
+    "Document load timing does not establish complete route readiness",
+    "Populated scenarios include a preparatory storage-seeding visit",
+    "Cross-browser performance remains unverified",
+    "No live AI generation quality evaluation performed in this phase"
+  ]
+}

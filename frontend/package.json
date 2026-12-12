@@ -11,7 +11,9 @@
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:report": "playwright show-report",
-    "test:unit": "node --test tests/unit/*.test.mjs"
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "check:production": "node scripts/check-production-build.mjs",
+    "test:production": "node --test scripts/test-production-build.mjs"
   },
   "dependencies": {
     "katex": "^0.19.1",

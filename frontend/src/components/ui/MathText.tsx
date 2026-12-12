@@ -1,6 +1,9 @@
-import { Fragment } from 'react'
-import katex from 'katex'
-import 'katex/dist/katex.min.css'
+import { Fragment, lazy, Suspense } from 'react'
+import ErrorBoundary from './ErrorBoundary'
+
+const MathExpression = lazy(
+  () => import('./MathExpression'),
+)
 
 interface Props {
   text: string
@@ -63,42 +66,6 @@ function splitMathText(text: string): TextPart[] {
   return parts
 }
 
-function renderMath(part: TextPart) {
-  try {
-    const html = katex.renderToString(part.content, {
-      displayMode: part.type === 'display',
-      throwOnError: true,
-      trust: false,
-      strict: 'error',
-      output: 'htmlAndMathml',
-      maxExpand: 100,
-      maxSize: 20,
-    })
-
-    return (
-      <span
-        dir="ltr"
-        className={
-          part.type === 'display'
-            ? 'math-display'
-            : 'math-inline'
-        }
-        dangerouslySetInnerHTML={{ __html: html }}
-      />
-    )
-  } catch {
-    return (
-      <span
-        className="math-fallback"
-        dir="ltr"
-        title="Mathematical expression could not be rendered"
-      >
-        {part.original}
-      </span>
-    )
-  }
-}
-
 export default function MathText({
   text,
   className = '',
@@ -111,7 +78,40 @@ export default function MathText({
         <Fragment key={index}>
           {part.type === 'text'
             ? part.content
-            : renderMath(part)}
+            : (
+                <ErrorBoundary
+                  key={`${part.type}:${part.original}`}
+                  fallback={
+                    <span
+                      className="math-fallback math-unavailable"
+                      dir="ltr"
+                      title="Mathematical renderer unavailable"
+                    >
+                      {part.original}
+                    </span>
+                  }
+                >
+                  <Suspense
+                    fallback={
+                      <span
+                        className="math-loading"
+                        dir="ltr"
+                        aria-busy="true"
+                      >
+                        {part.original}
+                      </span>
+                    }
+                  >
+                    <MathExpression
+                      part={{
+                        type: part.type,
+                        content: part.content,
+                        original: part.original,
+                      }}
+                    />
+                  </Suspense>
+                </ErrorBoundary>
+              )}
         </Fragment>
       ))}
     </span>
