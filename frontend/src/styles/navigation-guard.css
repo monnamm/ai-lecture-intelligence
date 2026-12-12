@@ -1,0 +1,97 @@
+.navigation-guard {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(460px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 28px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #ffffff;
+  color: #172033;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.22);
+}
+
+.navigation-guard::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.ng-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  background: #fff7ed;
+  color: #b45309;
+}
+
+.navigation-guard h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+  font-weight: 650;
+}
+
+.navigation-guard p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #64748b;
+}
+
+.navigation-guard .ng-recommendation {
+  color: #334155;
+  font-weight: 500;
+}
+
+.ng-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.ng-actions button {
+  flex: 1;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ng-stay {
+  background: #263b63;
+  border: 1px solid #263b63;
+  color: white;
+}
+
+.ng-stay:hover {
+  background: #1e2e4d;
+}
+
+.ng-leave {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #b91c1c;
+}
+
+.ng-leave:hover {
+  background: #fef2f2;
+}
+
+.ng-actions button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .ng-actions {
+    flex-direction: column;
+  }
+}

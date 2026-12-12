@@ -1,0 +1,30 @@
+{
+  "transcript_id": "00000000-0000-4000-8000-000000000002",
+  "eligible": true,
+  "processing_limits": {
+    "valid": true,
+    "segment_count": 229,
+    "original_segment_count": 229,
+    "original_character_count": 26507,
+    "segment_character_count": 24218,
+    "first_timestamp_seconds": 0,
+    "last_timestamp_seconds": 3420,
+    "transcript_span_seconds": 3420,
+    "chunk_minutes": 10,
+    "chunk_count": 6,
+    "estimated_operations": {
+      "summarisation_operations": 6,
+      "maximum_classification_operations": 14,
+      "topic_grouping_operations": 1,
+      "maximum_logical_ai_operations": 21
+    },
+    "limits": {
+      "maximum_lecture_minutes": 120,
+      "maximum_transcript_segments": 5000,
+      "maximum_transcript_characters": 500000,
+      "maximum_chunks": 12,
+      "maximum_logical_ai_operations": 1000
+    }
+  },
+  "reason": null
+}

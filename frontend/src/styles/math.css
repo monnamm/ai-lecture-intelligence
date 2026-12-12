@@ -1,0 +1,45 @@
+.math-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.math-inline {
+  display: inline-block;
+  direction: ltr;
+  unicode-bidi: isolate;
+  vertical-align: baseline;
+  max-width: 100%;
+}
+
+.math-display {
+  display: block;
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 12px 4px;
+  margin: 8px 0;
+  text-align: center;
+}
+
+.math-display .katex-display {
+  margin: 0;
+}
+
+.math-text .katex {
+  font-size: 1.08em;
+}
+
+.math-fallback {
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
+  font-family: monospace;
+}
+
+@media print {
+  .math-display {
+    break-inside: avoid;
+    overflow: visible;
+  }
+}

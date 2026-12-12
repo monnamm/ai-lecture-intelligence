@@ -1,0 +1,371 @@
+{
+  "transcript_id": "00000000-0000-4000-8000-000000000002",
+  "lecture_title": "Synthetic Algorithms — Lecture B",
+  "language": "en",
+  "processing_limits": {
+    "valid": true,
+    "segment_count": 229,
+    "original_segment_count": 229,
+    "original_character_count": 26507,
+    "segment_character_count": 24218,
+    "first_timestamp_seconds": 0,
+    "last_timestamp_seconds": 3420,
+    "transcript_span_seconds": 3420,
+    "chunk_minutes": 10,
+    "chunk_count": 6,
+    "estimated_operations": {
+      "summarisation_operations": 6,
+      "maximum_classification_operations": 14,
+      "topic_grouping_operations": 1,
+      "maximum_logical_ai_operations": 21
+    },
+    "limits": {
+      "maximum_lecture_minutes": 120,
+      "maximum_transcript_segments": 5000,
+      "maximum_transcript_characters": 500000,
+      "maximum_chunks": 12,
+      "maximum_logical_ai_operations": 1000
+    }
+  },
+  "study_guide": {
+    "pipeline_version": "1.1.0",
+    "status": "success",
+    "model": "synthetic-test-model",
+    "configuration": "synthetic-test",
+    "transcript": {
+      "segment_count": 229,
+      "first_timestamp": "00:00:00",
+      "last_timestamp": "00:57:00"
+    },
+    "chunk_count": 6,
+    "chunk_summaries": [
+      {
+        "chunk_id": 1,
+        "start_timestamp": "00:00:00",
+        "end_timestamp": "00:09:45",
+        "segment_count": 40,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 1.",
+        "key_concepts": [
+          {
+            "concept": "Algorithm",
+            "explanation": "An algorithm is a finite sequence of well-defined computational instructions.",
+            "timestamp": "00:00:00"
+          },
+          {
+            "concept": "Input",
+            "explanation": "An input supplies the data on which an algorithm operates.",
+            "timestamp": "00:04:00"
+          },
+          {
+            "concept": "Output",
+            "explanation": "An output represents the result produced by an algorithm.",
+            "timestamp": "00:08:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      },
+      {
+        "chunk_id": 2,
+        "start_timestamp": "00:10:00",
+        "end_timestamp": "00:19:45",
+        "segment_count": 40,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 2.",
+        "key_concepts": [
+          {
+            "concept": "Correctness",
+            "explanation": "A correct algorithm satisfies its specification for every valid input.",
+            "timestamp": "00:12:00"
+          },
+          {
+            "concept": "Termination",
+            "explanation": "Termination requires an algorithm to finish after finitely many steps.",
+            "timestamp": "00:16:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      },
+      {
+        "chunk_id": 3,
+        "start_timestamp": "00:20:00",
+        "end_timestamp": "00:29:45",
+        "segment_count": 40,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 3.",
+        "key_concepts": [
+          {
+            "concept": "Time complexity",
+            "explanation": "Time complexity describes how the number of operations grows with input size.",
+            "timestamp": "00:20:00"
+          },
+          {
+            "concept": "Space complexity",
+            "explanation": "Space complexity describes memory requirements as input size increases.",
+            "timestamp": "00:24:00"
+          },
+          {
+            "concept": "Big O notation",
+            "explanation": "Big O expresses an asymptotic upper bound on the growth of a function.",
+            "timestamp": "00:28:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      },
+      {
+        "chunk_id": 4,
+        "start_timestamp": "00:30:00",
+        "end_timestamp": "00:39:45",
+        "segment_count": 40,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 4.",
+        "key_concepts": [
+          {
+            "concept": "Linear complexity",
+            "explanation": "Linear complexity grows proportionally to the input size, such as $O(n)$.",
+            "timestamp": "00:32:00"
+          },
+          {
+            "concept": "Quadratic complexity",
+            "explanation": "Quadratic complexity grows with the square of input size, such as $O(n^2)$.",
+            "timestamp": "00:36:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      },
+      {
+        "chunk_id": 5,
+        "start_timestamp": "00:40:00",
+        "end_timestamp": "00:49:45",
+        "segment_count": 40,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 5.",
+        "key_concepts": [
+          {
+            "concept": "Linear search",
+            "explanation": "Linear search examines elements sequentially until a target is found.",
+            "timestamp": "00:40:00"
+          },
+          {
+            "concept": "Binary search",
+            "explanation": "Binary search repeatedly halves a sorted search interval.",
+            "timestamp": "00:44:00"
+          },
+          {
+            "concept": "Selection sort",
+            "explanation": "Selection sort repeatedly selects the smallest remaining element.",
+            "timestamp": "00:48:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      },
+      {
+        "chunk_id": 6,
+        "start_timestamp": "00:50:00",
+        "end_timestamp": "00:57:00",
+        "segment_count": 29,
+        "lecture_summary": "Synthetic algorithms lecture, chunk 6.",
+        "key_concepts": [
+          {
+            "concept": "Insertion sort",
+            "explanation": "Insertion sort builds a sorted prefix by inserting elements into position.",
+            "timestamp": "00:52:00"
+          }
+        ],
+        "processing_time_seconds": 0.1
+      }
+    ],
+    "total_concepts": 14,
+    "classification_counts": {
+      "explained": 14,
+      "mentioned": 0,
+      "uncertain": 0
+    },
+    "section_count": 3,
+    "sections": [
+      {
+        "section_id": "section-001",
+        "title": "Algorithm fundamentals",
+        "concept_count": 5,
+        "start_timestamp": "00:00:00",
+        "last_concept_timestamp": "00:16:00",
+        "concepts": [
+          {
+            "concept_id": "concept-001",
+            "concept": "Algorithm",
+            "explanation": "An algorithm is a finite sequence of well-defined computational instructions.",
+            "timestamp": "00:00:00",
+            "source_chunk": 1,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:00:00"
+          },
+          {
+            "concept_id": "concept-002",
+            "concept": "Input",
+            "explanation": "An input supplies the data on which an algorithm operates.",
+            "timestamp": "00:04:00",
+            "source_chunk": 1,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:04:00"
+          },
+          {
+            "concept_id": "concept-003",
+            "concept": "Output",
+            "explanation": "An output represents the result produced by an algorithm.",
+            "timestamp": "00:08:00",
+            "source_chunk": 1,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:08:00"
+          },
+          {
+            "concept_id": "concept-004",
+            "concept": "Correctness",
+            "explanation": "A correct algorithm satisfies its specification for every valid input.",
+            "timestamp": "00:12:00",
+            "source_chunk": 2,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:12:00"
+          },
+          {
+            "concept_id": "concept-005",
+            "concept": "Termination",
+            "explanation": "Termination requires an algorithm to finish after finitely many steps.",
+            "timestamp": "00:16:00",
+            "source_chunk": 2,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:16:00"
+          }
+        ]
+      },
+      {
+        "section_id": "section-002",
+        "title": "Complexity analysis",
+        "concept_count": 5,
+        "start_timestamp": "00:20:00",
+        "last_concept_timestamp": "00:36:00",
+        "concepts": [
+          {
+            "concept_id": "concept-006",
+            "concept": "Time complexity",
+            "explanation": "Time complexity describes how the number of operations grows with input size.",
+            "timestamp": "00:20:00",
+            "source_chunk": 3,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:20:00"
+          },
+          {
+            "concept_id": "concept-007",
+            "concept": "Space complexity",
+            "explanation": "Space complexity describes memory requirements as input size increases.",
+            "timestamp": "00:24:00",
+            "source_chunk": 3,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:24:00"
+          },
+          {
+            "concept_id": "concept-008",
+            "concept": "Big O notation",
+            "explanation": "Big O expresses an asymptotic upper bound on the growth of a function.",
+            "timestamp": "00:28:00",
+            "source_chunk": 3,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:28:00"
+          },
+          {
+            "concept_id": "concept-009",
+            "concept": "Linear complexity",
+            "explanation": "Linear complexity grows proportionally to the input size, such as $O(n)$.",
+            "timestamp": "00:32:00",
+            "source_chunk": 4,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:32:00"
+          },
+          {
+            "concept_id": "concept-010",
+            "concept": "Quadratic complexity",
+            "explanation": "Quadratic complexity grows with the square of input size, such as $O(n^2)$.",
+            "timestamp": "00:36:00",
+            "source_chunk": 4,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:36:00"
+          }
+        ]
+      },
+      {
+        "section_id": "section-003",
+        "title": "Searching and sorting",
+        "concept_count": 4,
+        "start_timestamp": "00:40:00",
+        "last_concept_timestamp": "00:52:00",
+        "concepts": [
+          {
+            "concept_id": "concept-011",
+            "concept": "Linear search",
+            "explanation": "Linear search examines elements sequentially until a target is found.",
+            "timestamp": "00:40:00",
+            "source_chunk": 5,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:40:00"
+          },
+          {
+            "concept_id": "concept-012",
+            "concept": "Binary search",
+            "explanation": "Binary search repeatedly halves a sorted search interval.",
+            "timestamp": "00:44:00",
+            "source_chunk": 5,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:44:00"
+          },
+          {
+            "concept_id": "concept-013",
+            "concept": "Selection sort",
+            "explanation": "Selection sort repeatedly selects the smallest remaining element.",
+            "timestamp": "00:48:00",
+            "source_chunk": 5,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:48:00"
+          },
+          {
+            "concept_id": "concept-014",
+            "concept": "Insertion sort",
+            "explanation": "Insertion sort builds a sorted prefix by inserting elements into position.",
+            "timestamp": "00:52:00",
+            "source_chunk": 6,
+            "classification": "explained",
+            "classification_reasoning": "Explicitly explained in the synthetic lecture.",
+            "evidence_timestamp": "00:52:00"
+          }
+        ]
+      }
+    ],
+    "validation": {
+      "all_concept_timestamps_valid": true,
+      "all_non_null_evidence_timestamps_valid": true,
+      "validated_concepts": 14,
+      "missing_evidence_count": 0,
+      "concept_integrity": {
+        "valid": true,
+        "expected_concepts": 14,
+        "retained_concepts": 14,
+        "missing_concepts": 0,
+        "unknown_concepts": 0,
+        "duplicate_concepts": 0,
+        "modified_concept_records": 0,
+        "concept_retention": 1
+      }
+    },
+    "processing_metadata": {
+      "merger_version": "1.0.0",
+      "merger_method": "synthetic",
+      "total_processing_time_seconds": 0.6
+    }
+  }
+}

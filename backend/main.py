@@ -15,8 +15,13 @@ import logging
 
 from lecture_pipeline import process_lecture
 
+from lecture_concurrency import (
+    exclusive_ai_processing,
+)
+
 from lecture_processing_limits import (
     validate_lecture_processing_limits,
+    LectureLimitExceededError,
     CHUNK_MINUTES,
 )
 
@@ -240,7 +245,11 @@ def summarise_transcript(transcript_id: str):
         ) from error
 
     try:
-        summary = summarise_lecture(formatted_transcript)
+        with exclusive_ai_processing():
+            summary = summarise_lecture(formatted_transcript)
+
+    except HTTPException:
+        raise
 
     except AIServiceUnavailableError as error:
         raise HTTPException(
@@ -264,6 +273,63 @@ def summarise_transcript(transcript_id: str):
         "transcript_id": transcript_record["id"],
         "lecture_title": transcript_record["lecture_title"],
         "summary": summary
+    }
+
+
+
+@app.get("/transcripts/{transcript_id}/processing-eligibility")
+def get_processing_eligibility(transcript_id: str):
+    """Check lecture eligibility without external AI requests."""
+
+    transcript_record = get_transcript(transcript_id)
+
+    try:
+        processing_limits = validate_lecture_processing_limits(
+            transcript_record
+        )
+
+    except LectureLimitExceededError as error:
+        return {
+            "transcript_id": transcript_record["id"],
+            "eligible": False,
+            "processing_limits": None,
+            "reason": {
+                "code": "processing_limit_exceeded",
+                "limit": error.limit,
+                "observed": error.observed,
+                "maximum": error.maximum,
+                "message": str(error),
+            },
+        }
+
+    except ValueError:
+        return {
+            "transcript_id": transcript_record["id"],
+            "eligible": False,
+            "processing_limits": None,
+            "reason": {
+                "code": "invalid_transcript",
+                "message": (
+                    "Transcript contains invalid processing data."
+                ),
+            },
+        }
+
+    except Exception as error:
+        logger.error(
+            "Eligibility check failed: %s",
+            type(error).__name__,
+        )
+        raise HTTPException(
+            status_code=500,
+            detail="Unable to check processing eligibility.",
+        ) from error
+
+    return {
+        "transcript_id": transcript_record["id"],
+        "eligible": True,
+        "processing_limits": processing_limits,
+        "reason": None,
     }
 
 
@@ -308,10 +374,14 @@ def generate_study_guide(transcript_id: str):
     # Execute the complete production pipeline.
 
     try:
-        study_guide = process_lecture(
-            transcript_record["segments"],
-            chunk_minutes=CHUNK_MINUTES,
-        )
+        with exclusive_ai_processing():
+            study_guide = process_lecture(
+                transcript_record["segments"],
+                chunk_minutes=CHUNK_MINUTES,
+            )
+
+    except HTTPException:
+        raise
 
     except Exception as error:
 
