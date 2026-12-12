@@ -251,3 +251,42 @@ See:
 
 for concurrent storage acceptance requirements
 and verification results.
+
+## Persistent Storage Reliability
+
+Study guides are persisted in IndexedDB with backward
+compatibility and non-destructive corruption handling.
+
+Reliability guarantees within the tested scope include:
+
+- Backward compatibility with legacy revision-free records.
+- UUID revision assignment on successful writes.
+- Atomic conditional replacement and deletion.
+- Stale record conflict detection.
+- Independent validation of stored records.
+- Partial library availability when records are corrupted.
+- Explicit corruption warnings and accurate partial statistics.
+- Prevention of unsafe corrupted-record replacement or deletion.
+- Recovery from temporary database opening failures.
+- Cleanup of abandoned database connections.
+- Preservation of incompatible newer database versions.
+
+### Verified Automated Testing Baseline
+
+| Test category | Tests |
+|---|---:|
+| Frontend unit tests | 37 |
+| Browser acceptance tests | 93 |
+| Backend acceptance tests | 30 |
+| Total | 160 |
+
+The persistent storage acceptance suites contain 28 tests
+and completed 280 successful repeatability executions
+with zero failures and zero retries.
+
+Browser acceptance coverage uses Chromium with synthetic
+fixtures and mocked API responses.
+
+See the [phase engineering report](../docs/testing/phase-6.9.9.3.7.10.md)
+for implementation details, regression evidence and known
+limitations.

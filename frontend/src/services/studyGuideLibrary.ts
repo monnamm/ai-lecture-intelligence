@@ -21,6 +21,8 @@ export interface SavedStudyGuide {
 
 function openDatabase(): Promise<IDBDatabase> {
   return new Promise((resolve, reject) => {
+    let abandoned = false
+
     const request = indexedDB.open(
       DATABASE_NAME,
       DATABASE_VERSION,
@@ -39,6 +41,13 @@ function openDatabase(): Promise<IDBDatabase> {
     request.onsuccess = () => {
       const database = request.result
 
+      // A blocked opening may succeed after its caller
+      // has already received a rejection.
+      if (abandoned) {
+        database.close()
+        return
+      }
+
       database.onversionchange = () => database.close()
 
       resolve(database)
@@ -52,6 +61,8 @@ function openDatabase(): Promise<IDBDatabase> {
     }
 
     request.onblocked = () => {
+      abandoned = true
+
       reject(
         new Error(
           'Study-guide storage is blocked by another browser tab.',
@@ -298,20 +309,63 @@ export async function saveStudyGuide(
   return record
 }
 
-export async function listStudyGuides():
-  Promise<SavedStudyGuide[]> {
-  const records = await runTransaction(
+export interface StudyGuideLibrarySnapshot {
+  records: SavedStudyGuide[]
+  invalidRecordCount: number
+}
+
+/**
+ * Restore valid records independently.
+ * Invalid records are counted but never modified.
+ * Database and transaction failures still reject.
+ */
+export async function readStudyGuideLibrary():
+  Promise<StudyGuideLibrarySnapshot> {
+  const storedRecords = await runTransaction(
     'readonly',
     (store) => store.getAll(),
   )
 
-  return records
-    .map(validateSavedRecord)
-    .sort(
-      (a, b) =>
-        Date.parse(b.saved_at) -
-        Date.parse(a.saved_at),
+  const records: SavedStudyGuide[] = []
+  let invalidRecordCount = 0
+
+  for (const storedRecord of storedRecords) {
+    try {
+      records.push(
+        validateSavedRecord(storedRecord),
+      )
+    } catch {
+      invalidRecordCount++
+    }
+  }
+
+  records.sort(
+    (a, b) =>
+      Date.parse(b.saved_at) -
+      Date.parse(a.saved_at),
+  )
+
+  return {
+    records,
+    invalidRecordCount,
+  }
+}
+
+/**
+ * Strict library read for consumers that require
+ * every stored record to be valid.
+ */
+export async function listStudyGuides():
+  Promise<SavedStudyGuide[]> {
+  const snapshot = await readStudyGuideLibrary()
+
+  if (snapshot.invalidRecordCount > 0) {
+    throw new Error(
+      'The study-guide library contains invalid records.',
     )
+  }
+
+  return snapshot.records
 }
 
 export async function getSavedStudyGuide(
@@ -346,9 +400,13 @@ export async function deleteStudyGuide(
 }
 
 export async function getStudyGuideStatistics() {
-  const guides = await listStudyGuides()
+  const {
+    records: guides,
+    invalidRecordCount,
+  } = await readStudyGuideLibrary()
 
   return {
+    invalidRecordCount,
     guideCount: guides.length,
     conceptCount: guides.reduce(
       (total, record) =>

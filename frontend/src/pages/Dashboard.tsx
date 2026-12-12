@@ -19,6 +19,7 @@ export default function Dashboard() {
     guideCount: number
     conceptCount: number
     topicCount: number
+    invalidRecordCount: number
   } | null>(null)
 
   const [guideStatsError, setGuideStatsError] =
@@ -65,7 +66,17 @@ export default function Dashboard() {
       description: guideStatsError
         ? 'Storage unavailable'
         : guideStats
-          ? `${guideStats.conceptCount.toLocaleString()} key concepts`
+          ? `${guideStats.conceptCount.toLocaleString()} key concepts` +
+            (
+              guideStats.invalidRecordCount > 0
+                ? ` · ${guideStats.invalidRecordCount} invalid ` +
+                  (
+                    guideStats.invalidRecordCount === 1
+                      ? 'record excluded'
+                      : 'records excluded'
+                  )
+                : ''
+            )
           : 'Loading saved guides...',
       icon: BookOpen,
     },

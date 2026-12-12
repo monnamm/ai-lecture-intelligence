@@ -14,7 +14,7 @@ import {
   saveStudyGuide,
   getSavedStudyGuide,
   StudyGuideConflictError,
-  listStudyGuides,
+  readStudyGuideLibrary,
   deleteStudyGuide,
 } from '../services/studyGuideLibrary'
 
@@ -52,13 +52,17 @@ export default function StudyGuides() {
   const [libraryError, setLibraryError] =
     useState('')
 
+  const [invalidRecordCount, setInvalidRecordCount] =
+    useState(0)
+
   useEffect(() => {
     let active = true
 
-    listStudyGuides()
-      .then((records) => {
+    readStudyGuideLibrary()
+      .then(({ records, invalidRecordCount }) => {
         if (!active) return
 
+        setInvalidRecordCount(invalidRecordCount)
         setSavedGuides(records)
 
         if (records.length > 0) {
@@ -128,8 +132,12 @@ export default function StudyGuides() {
     } catch (err) {
       if (err instanceof StudyGuideConflictError) {
         try {
-          const records = await listStudyGuides()
+          const {
+            records,
+            invalidRecordCount,
+          } = await readStudyGuideLibrary()
 
+          setInvalidRecordCount(invalidRecordCount)
           setSavedGuides(records)
 
           setResponse(
@@ -216,8 +224,12 @@ export default function StudyGuides() {
     } catch (err) {
       if (err instanceof StudyGuideConflictError) {
         try {
-          const records = await listStudyGuides()
+          const {
+            records,
+            invalidRecordCount,
+          } = await readStudyGuideLibrary()
 
+          setInvalidRecordCount(invalidRecordCount)
           setSavedGuides(records)
 
           setResponse(
@@ -339,6 +351,26 @@ export default function StudyGuides() {
           </p>
         )}
 
+        {invalidRecordCount > 0 && (
+          <div
+            className="sg-storage-warning"
+            role="alert"
+          >
+            <strong>
+              {invalidRecordCount}{' '}
+              {invalidRecordCount === 1
+                ? 'invalid study-guide record detected.'
+                : 'invalid study-guide records detected.'}
+            </strong>
+
+            <p>
+              Invalid records have been preserved in
+              storage. Valid study guides remain
+              available.
+            </p>
+          </div>
+        )}
+
         {libraryError && (
           <div className="sg-error" role="alert">
             {libraryError}
@@ -353,6 +385,7 @@ export default function StudyGuides() {
 
         {!libraryLoading &&
           !libraryError &&
+          invalidRecordCount === 0 &&
           savedGuides.length === 0 && (
             <p className="sg-note">
               Import a study guide to start your library.
