@@ -1,0 +1,143 @@
+name: Frontend CI
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: frontend-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  frontend:
+    name: Frontend quality gate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    env:
+      CI: 'true'
+      GEMINI_API_KEY: ''
+      GOOGLE_API_KEY: ''
+      OPENAI_API_KEY: ''
+      ANTHROPIC_API_KEY: ''
+      GOOGLE_APPLICATION_CREDENTIALS: ''
+      PYTHON_DOTENV_DISABLED: '1'
+
+    defaults:
+      run:
+        shell: bash
+        working-directory: frontend
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24.23.0'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Verify runtime versions
+        run: |
+          node --version
+          npm --version
+
+          test "$(node --version)" = "v24.23.0"
+          test "$(npm --version)" = "11.21.3"
+
+      - name: Install locked dependencies
+        run: npm ci
+
+      - name: Verify frontend dependency tree
+        run: npm ls --depth=0
+
+      - name: Prepare verification logs
+        run: mkdir -p "$RUNNER_TEMP/frontend-ci"
+
+      - name: Run ESLint
+        run: |
+          set -o pipefail
+          npm run lint 2>&1 | tee "$RUNNER_TEMP/frontend-ci/lint.log"
+
+      - name: Build production frontend
+        run: |
+          set -o pipefail
+          npm run build 2>&1 | tee "$RUNNER_TEMP/frontend-ci/build.log"
+
+      - name: Enforce production performance budgets
+        run: |
+          set -o pipefail
+          npm run check:production 2>&1 | tee "$RUNNER_TEMP/frontend-ci/performance.log"
+
+      - name: Test production build safeguards
+        run: |
+          set -o pipefail
+          npm run test:production 2>&1 | tee "$RUNNER_TEMP/frontend-ci/production-tests.log"
+
+      - name: Run frontend unit tests
+        run: |
+          set -o pipefail
+          npm run test:unit 2>&1 | tee "$RUNNER_TEMP/frontend-ci/unit-tests.log"
+
+      - name: Install Chromium and system dependencies
+        run: npx playwright install --with-deps chromium
+
+      - name: Run browser acceptance tests
+        run: |
+          set -o pipefail
+          npm run test:e2e -- \
+            --workers=1 \
+            --retries=0 2>&1 | tee "$RUNNER_TEMP/frontend-ci/browser-tests.log"
+
+      - name: Verify repository remains clean
+        working-directory: .
+        run: |
+          git status --short
+
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "Unexpected repository modifications."
+            exit 1
+          fi
+
+          echo "Repository integrity verified."
+
+      - name: Upload frontend verification logs
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: frontend-verification-logs
+          path: ${{ runner.temp }}/frontend-ci
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Upload Playwright HTML report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: playwright-report
+          path: frontend/playwright-report/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Upload browser failure diagnostics
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: browser-failure-diagnostics
+          path: frontend/test-results/
+          retention-days: 14
+          if-no-files-found: ignore
