@@ -1,5 +1,9 @@
 # AI Lecture Intelligence
 
+[![Frontend CI](https://github.com/monnamm/ai-lecture-intelligence/actions/workflows/frontend-ci.yml/badge.svg?branch=main)](https://github.com/monnamm/ai-lecture-intelligence/actions/workflows/frontend-ci.yml)
+[![Backend CI](https://github.com/monnamm/ai-lecture-intelligence/actions/workflows/backend-ci.yml/badge.svg?branch=main)](https://github.com/monnamm/ai-lecture-intelligence/actions/workflows/backend-ci.yml)
+
+
 A Chrome extension for extracting and analysing university lecture transcripts, with a focus on making recorded lectures easier to navigate, review and study.
 
 ## Project Overview
@@ -112,3 +116,107 @@ Detailed engineering report:
 
 Performance measurements:
 [Final performance results](docs/performance/optimisation-final.json).
+
+## Continuous Integration and Quality Assurance
+
+AI Lecture Intelligence includes independent frontend
+and backend GitHub Actions workflows for automated
+verification on Ubuntu Linux.
+
+### Automated verification
+
+| Verification suite | Tests |
+|---|---:|
+| Frontend unit tests | 37 |
+| Browser functional tests | 106 |
+| Browser performance acceptance | 7 |
+| Production build-verifier tests | 7 |
+| Offline backend acceptance | 37 |
+| Offline isolation safeguards | 8 |
+| Total acceptance tests | 202 |
+| Observational benchmarks | 5 |
+| Total test executions | 207 |
+
+The initial remote Linux verification passed all
+207 test executions and validated all 148 tracked
+Python source files.
+
+### Frontend quality gates
+
+- Locked npm dependency installation.
+- ESLint static analysis.
+- TypeScript and Vite production build.
+- Production asset size budgets.
+- Independent mathematical renderer verification.
+- Automated unit testing.
+- Chromium browser regression testing.
+- Repository integrity verification.
+
+### Backend quality gates
+
+- Pinned Python production dependencies.
+- Dependency integrity verification.
+- Repository-wide Python syntax validation.
+- Explicit offline test module allowlist.
+- AI credential isolation.
+- Dotenv loading prevention.
+- Python audit-hook network safeguards.
+- Offline backend acceptance testing.
+
+### CI reliability and reproducibility
+
+GitHub Actions dependencies are pinned to immutable
+commit identifiers.
+
+Verification logs and Playwright HTML reports are
+retained as downloadable workflow artefacts.
+
+Controlled negative testing confirms that frontend
+test failures and Python syntax errors cause CI
+rejection while preserving diagnostic logs.
+
+### Run verification locally
+
+Frontend:
+
+```bash
+cd frontend
+npm ci
+npm run lint
+npm run build
+npm run check:production
+npm run test:production
+npm run test:unit
+npm run test:e2e
+```
+
+Backend, from the repository root:
+
+```bash
+backend/.venv/bin/python scripts/check_python_syntax.py
+backend/.venv/bin/python scripts/test_offline_runner.py
+backend/.venv/bin/python scripts/run_backend_offline.py
+```
+
+The standard CI test scope does not require live
+AI API requests. Python-level network safeguards
+are not a complete operating-system sandbox.
+
+Detailed verification evidence is available in the
+[CI engineering report](docs/testing/phase-6.9.9.3.7.12.md).
+
+### Protected development workflow
+
+The main branch requires pull requests and successful
+frontend and backend quality checks before merging.
+
+Protection applies to administrators, prohibits force
+pushes and requires branches to be up to date.
+
+The standard development process is:
+
+1. Create a feature branch.
+2. Implement and locally verify changes.
+3. Open a pull request.
+4. Pass both automated quality gates.
+5. Merge verified changes into main.

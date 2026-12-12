@@ -7,7 +7,7 @@ class FakeClock:
     def __init__(self):
         self.now = 0.0
         self.waits = []
-§
+
     def clock(self):
         return self.now
 
