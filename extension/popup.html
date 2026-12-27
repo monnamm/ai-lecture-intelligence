@@ -1,15 +1,53 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <style>
-    body { font-family: Arial; width: 260px; padding: 12px; }
-    button { width: 100%; padding: 10px; cursor: pointer; }
-  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Transcript Extractor</title>
+  <link rel="stylesheet" href="popup.css">
 </head>
 <body>
-  <h3>Panopto Lecture Agent</h3>
-  <button id="extractBtn">Extract Transcript</button>
-  <p id="status"></p>
-  <script src="popup.js"></script>
+  <main class="popup">
+    <header class="brand">
+      <img
+        class="brand-icon"
+        src="icons/icon128.png"
+        alt=""
+        width="48"
+        height="48"
+      >
+      <div class="brand-text">
+        <h1>AI Transcript Extractor</h1>
+        <p class="subtitle">Panopto &amp; Zoom</p>
+      </div>
+    </header>
+
+    <section class="content">
+      <p class="description">
+        Export timestamped transcripts directly
+        from your lecture recording.
+      </p>
+
+      <button id="extractBtn" type="button">
+        <span class="download-icon" aria-hidden="true">&#8595;</span>
+        <span>Extract Transcript</span>
+      </button>
+
+      <p
+        id="status"
+        class="status"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      ></p>
+    </section>
+
+    <footer class="footer">
+      <span>Local export &middot; TXT</span>
+      <span>v0.2.0</span>
+    </footer>
+  </main>
+
+  <script type="module" src="popup.js"></script>
 </body>
 </html>

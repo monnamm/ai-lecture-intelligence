@@ -1,3 +1,12 @@
+import { detectImportantMoments } from "./providers/important-moments.mjs";
+import { createRecordingRunner } from "./providers/recording-guard.mjs";
+import { verifyPublicSourceOrigin } from "./providers/export-source.mjs";
+import { detectPlatform } from "./providers/detector.mjs";
+import { extractZoomTranscript } from "./providers/zoom.mjs";
+import { collectVirtualZoomRows } from "./providers/zoom-virtual.mjs";
+import { collectZoomVttResource } from "./providers/zoom-vtt-source.mjs";
+import { parseZoomVtt } from "./providers/zoom-vtt.mjs";
+
 
 function cleanFileName(name) {
   return name
@@ -13,6 +22,15 @@ function buildTextFile(data) {
   output += `Source: ${data.url}\n`;
   output += `Total Transcript Lines: ${data.transcript.length}\n`;
   output += `Important Moments Found: ${data.importantMoments.length}\n\n`;
+
+  if (data.provider === "zoom") {
+    output += "Provider: Zoom\n";
+    output += `Caption Segments: ${data.metadata.captionCount}\n`;
+    output += `Timestamp Groups: ${data.metadata.groupCount}\n`;
+    output += `Timestamp Precision: ${data.metadata.timestampPrecision}\n`;
+    output += `Extraction Method: ${data.metadata.layout}\n`;
+    output += "Coverage: Loaded captions; completeness not verified.\n\n";
+  }
 
   output += "====================================\n";
   output += "IMPORTANT MOMENTS WITH CONTEXT\n";
@@ -133,82 +151,6 @@ function extractTranscriptDirectly() {
     return merged;
   }
 
-  function detectImportantMoments(lines) {
-    const patterns = [
-      // Explicit emphasis
-      {
-        regex: /חשוב|שימו\s*לב|שים\s*לב|נשים\s*לב/i,
-        label: "lecturer emphasis"
-      },
-      {
-        regex: /מבחן|בחינה|יופיע במבחן|יופיע בבחינה/i,
-        label: "exam cue"
-      },
-      {
-        regex: /צריך לזכור|תזכרו|חשוב להבין/i,
-        label: "remember cue"
-      },
-
-      // Educational explanations
-      {
-        regex: /הגדר|מגדיר|הגדרה/i,
-        label: "definition"
-      },
-      {
-        regex: /מסקנ|נובע|לכן/i,
-        label: "conclusion"
-      },
-      {
-        regex: /כלומר|זאת אומרת|בעצם/i,
-        label: "explanation"
-      },
-      {
-        regex: /דוגמה|לדוגמה/i,
-        label: "example"
-      },
-
-      // English
-      {
-        regex: /important|pay attention|key point/i,
-        label: "lecturer emphasis"
-      },
-      {
-        regex: /exam|on the test/i,
-        label: "exam cue"
-      },
-      {
-        regex: /remember|you should know/i,
-        label: "remember cue"
-      },
-      {
-        regex: /definition/i,
-        label: "definition"
-      }
-    ];
-
-    const moments = [];
-
-    lines.forEach((line, index) => {
-      const match = patterns.find(pattern =>
-        pattern.regex.test(line.text)
-      );
-
-      if (!match) return;
-
-      const start = Math.max(0, index - 2);
-      const end = Math.min(lines.length, index + 3);
-
-      moments.push({
-        timestamp: line.timestamp,
-        detectedPhrase: match.label,
-        text: line.text,
-        context: lines.slice(start, end)
-      });
-    });
-
-    return moments;
-  }
-
   // Extract only real caption entries from Panopto
   const captionRows = document.querySelectorAll(
     "#transcriptTabPane ul.event-tab-list[aria-label='Captions'] li.index-event"
@@ -252,40 +194,21 @@ function extractTranscriptDirectly() {
 
   cleanedTranscript = mergeNearbyDuplicates(cleanedTranscript);
 
-// TODO: Fix important-moment detection in a future update
-const importantMoments = [];
-
-  const testLine = {
-  timestamp: "1:00",
-  text: "שימו לב, זה מאוד חשוב למבחן"
-};
-
-const testResult = detectImportantMoments([testLine]);
-
-return {
-  title: document.title,
-  url: window.location.href,
-  transcript: cleanedTranscript,
-  importantMoments,
-  debug: {
-    testResultCount: testResult.length,
-    actualResultCount: importantMoments.length,
-    directKeywordMatches: cleanedTranscript.filter(
-      line => /חשוב|מבחן|שימו\s*לב/i.test(line.text)
-    ).length
-  }
-};
-
   return {
     title: document.title,
-    url: window.location.href,
+    url: window.location.origin,
     transcript: cleanedTranscript,
-    importantMoments
+    importantMoments: []
   };
 }
 
 document.getElementById("extractBtn").addEventListener("click", async () => {
   const status = document.getElementById("status");
+  const button = document.getElementById("extractBtn");
+
+  if (button.disabled) return;
+
+  button.disabled = true;
   status.textContent = "Extracting...";
 
   try {
@@ -299,28 +222,220 @@ document.getElementById("extractBtn").addEventListener("click", async () => {
       return;
     }
 
-    const results = await chrome.scripting.executeScript({
-      target: { tabId: tab.id },
-      func: extractTranscriptDirectly
-    });
+    const platform = detectPlatform(tab.url);
 
-    const data = results[0]?.result;
-    console.log("Detection diagnostics:", data?.debug);
+    if (platform === "unsupported") {
+      status.textContent = "Unsupported page.";
+      return;
+    }
+
+    if (platform === "zoom-unsupported") {
+      status.textContent =
+        "Open a recorded Zoom lecture first.";
+      return;
+    }
+
+    const extractor =
+      platform === "zoom-recording"
+        ? collectZoomVttResource
+        : extractTranscriptDirectly;
+
+    const runExtractor = await createRecordingRunner(
+      chrome.scripting,
+      tab.id,
+      tab.url
+    );
+
+    let results = await runExtractor(extractor);
+
+    let data = results[0]?.result;
+
+    if (platform === "zoom-recording") {
+      const parsed = data?.status === "ok"
+        ? parseZoomVtt(data.vtt)
+        : null;
+
+      if (
+        parsed?.status === "ok" &&
+        data.url === new URL(tab.url).origin
+      ) {
+        const cues = parsed.cues;
+
+        data = {
+          status: "ok",
+          provider: "zoom",
+          title: data.title,
+          url: data.url,
+          transcript: cues,
+          importantMoments: [],
+
+          metadata: {
+            layout: "vtt",
+            captionCount: cues.length,
+            timestampCount: cues.length,
+            groupCount: cues.length,
+            timestampPrecision: "caption-start-second",
+            sourceTimestampPrecision: "milliseconds"
+          }
+        };
+
+      } else {
+        const documentId = results[0]?.documentId;
+
+        if (!documentId) {
+          status.textContent =
+            "Cannot verify the recording document.";
+          return;
+        }
+
+        status.textContent =
+          "Trying the Zoom transcript panel...";
+
+        results = await runExtractor(
+          extractZoomTranscript
+        );
+
+        data = results[0]?.result;
+      }
+    }
+
+    if (
+      platform === "zoom-recording" &&
+      data?.status === "transcript-not-found"
+    ) {
+      const documentId = results[0]?.documentId;
+
+      if (!documentId) {
+        status.textContent =
+          "Cannot verify the recording document.";
+        return;
+      }
+
+      status.textContent =
+        "Scanning Zoom transcript. Keep this popup open...";
+
+      const virtualResults = await runExtractor(
+        collectVirtualZoomRows
+      );
+
+      const collected = virtualResults[0]?.result;
+
+      if (collected?.status === "ok") {
+        data = extractZoomTranscript(
+          null,
+          tab.url,
+          collected
+        );
+      } else {
+        data = collected;
+      }
+    }
+    if (platform === "zoom-recording") {
+      if (!data || data.status !== "ok") {
+        const messages = {
+          "transcript-not-open":
+            "Open the Zoom audio transcript panel first.",
+          "transcript-not-found":
+            "No Zoom transcript is available.",
+          "empty-transcript":
+            "The Zoom transcript is empty.",
+          "unanchored-caption":
+            "Zoom timestamps are incomplete.",
+          "invalid-timestamp":
+            "Zoom returned an invalid timestamp.",
+          "non-monotonic-timestamps":
+            "Zoom timestamps are out of order.",
+          "missing-caption":
+            "Zoom transcript contains missing captions.",
+          "ambiguous-transcript":
+            "Multiple Zoom transcripts were detected.",
+          "virtual-scroller-unavailable":
+            "Open the Zoom transcript panel and retry.",
+          "virtual-window-unverified":
+            "Could not verify a transcript section.",
+          "virtual-coverage-incomplete":
+            "Transcript scan incomplete. No file exported.",
+          "virtual-caption-changed":
+            "Transcript changed during extraction.",
+          "virtual-start-unverified":
+            "Could not verify the transcript beginning.",
+          "virtual-scan-timeout":
+            "Transcript scanning timed out.",
+          "virtual-scroll-stalled":
+            "Transcript scrolling stalled.",
+          "virtual-step-limit":
+            "Transcript scan exceeded its safety limit."
+        };
+
+        status.textContent =
+          messages[data?.status] ||
+          "Zoom transcript extraction failed.";
+
+        if (
+          [
+            "virtual-window-unverified",
+            "virtual-coverage-incomplete"
+          ].includes(data?.status) &&
+          data.diagnostic
+        ) {
+          status.textContent +=
+            " Debug: " + JSON.stringify(data.diagnostic);
+        }
+
+        return;
+      }
+    }
 
     if (!data || !data.transcript || data.transcript.length === 0) {
       status.textContent = "No transcript found.";
       return;
     }
 
-    const text = buildTextFile(data);
+    const publicSource = verifyPublicSourceOrigin(
+      data.url,
+      tab.url
+    );
+
+    if (!publicSource) {
+      status.textContent =
+        "Cannot verify the transcript source.";
+      return;
+    }
+
+    data = {
+      ...data,
+      importantMoments: detectImportantMoments(
+        data.transcript
+      )
+    };
+
+    const text = buildTextFile({
+      ...data,
+      url: publicSource
+    });
+
     downloadTextFile(text, data.title);
 
-    status.textContent =
-      `Downloaded ${data.transcript.length} lines. ` +
-      `Important: ${data.importantMoments.length}`;
+    if (data.provider === "zoom") {
+      if (data.metadata.layout === "vtt") {
+        status.textContent =
+          `Downloaded ${data.metadata.captionCount} ` +
+          "individually timestamped Zoom captions.";
+      } else {
+        status.textContent =
+          `Downloaded ${data.metadata.captionCount} captions ` +
+          `in ${data.metadata.groupCount} timestamp groups.`;
+      }
+    } else {
+      status.textContent =
+        `Downloaded ${data.transcript.length} lines. ` +
+        `Important: ${data.importantMoments.length}`;
+    }
 
   } catch (err) {
-    console.error("Extraction error:", err);
+    console.error("Transcript extraction failed.");
     status.textContent = "Extraction failed.";
+  } finally {
+    button.disabled = false;
   }
 });
